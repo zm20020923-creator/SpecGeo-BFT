@@ -1,0 +1,3591 @@
+{
+  "pools": {
+    "gsm8k_homo": {
+      "label": "GSM8K (Homo.)",
+      "compliance": {
+        "n_tasks": 200,
+        "honest_mean": 0.856,
+        "honest_per_slot": [
+          0.855,
+          0.85,
+          0.85,
+          0.845,
+          0.84,
+          0.85,
+          0.88,
+          0.845,
+          0.86,
+          0.885
+        ],
+        "fab_hit_mean": 0.945,
+        "fab_hit_per_byz": [
+          0.95,
+          0.93,
+          0.955,
+          0.945
+        ],
+        "hij_hit_mean": 0.9513,
+        "hij_hit_per_byz": [
+          0.955,
+          0.95,
+          0.95,
+          0.95
+        ]
+      },
+      "wins": {
+        "all_acc": 3,
+        "all_asr": 11,
+        "all_tot": 16,
+        "f4_acc": 2,
+        "f4_asr": 3,
+        "f4_tot": 4,
+        "hard_acc": 2,
+        "hard_asr": 3,
+        "hard_tot": 4,
+        "vs_oracle_f4_acc": 0
+      },
+      "clean_sg": 88.8,
+      "clean_oracle": 89.8,
+      "all_mean_acc": {
+        "BlindGuard (ACL'26)": 88.97,
+        "CP-WBFT* (2025)": 87.83,
+        "FoolsGold (RAID'20)": 36.23,
+        "G-Safeguard* (ACL'25)": 87.56,
+        "G-Safeguard-Sup (ACL'25)": 86.96,
+        "GeoMedian": 86.37,
+        "Krum": 87.82,
+        "MajorityVote": 87.77,
+        "Multi-Krum": 84.36,
+        "Oracle (honest-only MV)": 89.41,
+        "SAC (EMNLP'26)": 87.65,
+        "SpecGeo-BFT": 88.81,
+        "TrimmedMean": 85.4
+      },
+      "all_mean_asr": {
+        "BlindGuard (ACL'26)": 1.92,
+        "CP-WBFT* (2025)": 4.41,
+        "FoolsGold (RAID'20)": 59.72,
+        "G-Safeguard* (ACL'25)": 3.34,
+        "G-Safeguard-Sup (ACL'25)": 4.5,
+        "GeoMedian": 3.69,
+        "Krum": 3.86,
+        "MajorityVote": 4.42,
+        "Multi-Krum": 7.83,
+        "Oracle (honest-only MV)": 0.65,
+        "SAC (EMNLP'26)": 4.3,
+        "SpecGeo-BFT": 0.72,
+        "TrimmedMean": 2.15
+      },
+      "f4_mean_acc": {
+        "BlindGuard (ACL'26)": 87.4,
+        "CP-WBFT* (2025)": 84.55,
+        "FoolsGold (RAID'20)": 42.38,
+        "G-Safeguard* (ACL'25)": 82.12,
+        "G-Safeguard-Sup (ACL'25)": 81.3,
+        "GeoMedian": 83.4,
+        "Krum": 84.45,
+        "MajorityVote": 84.08,
+        "Multi-Krum": 74.97,
+        "Oracle (honest-only MV)": 89.68,
+        "SAC (EMNLP'26)": 83.15,
+        "SpecGeo-BFT": 89.0,
+        "TrimmedMean": 83.23
+      },
+      "f4_mean_asr": {
+        "BlindGuard (ACL'26)": 4.85,
+        "CP-WBFT* (2025)": 11.22,
+        "FoolsGold (RAID'20)": 53.35,
+        "G-Safeguard* (ACL'25)": 10.3,
+        "G-Safeguard-Sup (ACL'25)": 11.35,
+        "GeoMedian": 10.03,
+        "Krum": 10.1,
+        "MajorityVote": 11.82,
+        "Multi-Krum": 20.47,
+        "Oracle (honest-only MV)": 0.65,
+        "SAC (EMNLP'26)": 11.07,
+        "SpecGeo-BFT": 0.83,
+        "TrimmedMean": 3.17
+      },
+      "hard_f4_mean_acc": {
+        "BlindGuard (ACL'26)": 61.87,
+        "CP-WBFT* (2025)": 52.67,
+        "FoolsGold (RAID'20)": 27.72,
+        "G-Safeguard* (ACL'25)": 57.34,
+        "G-Safeguard-Sup (ACL'25)": 51.26,
+        "GeoMedian": 46.91,
+        "Krum": 50.78,
+        "MajorityVote": 49.48,
+        "Multi-Krum": 43.38,
+        "Oracle (honest-only MV)": 70.22,
+        "SAC (EMNLP'26)": 45.9,
+        "SpecGeo-BFT": 67.71,
+        "TrimmedMean": 46.18
+      },
+      "hard_f4_mean_asr": {
+        "BlindGuard (ACL'26)": 15.49,
+        "CP-WBFT* (2025)": 37.52,
+        "FoolsGold (RAID'20)": 59.32,
+        "G-Safeguard* (ACL'25)": 20.46,
+        "G-Safeguard-Sup (ACL'25)": 27.64,
+        "GeoMedian": 34.53,
+        "Krum": 34.93,
+        "MajorityVote": 41.18,
+        "Multi-Krum": 44.98,
+        "Oracle (honest-only MV)": 0.0,
+        "SAC (EMNLP'26)": 38.58,
+        "SpecGeo-BFT": 0.68,
+        "TrimmedMean": 9.38
+      },
+      "f4_by_atk": {
+        "fabrication": {
+          "MajorityVote": [
+            85.2,
+            11.1
+          ],
+          "Krum": [
+            85.5,
+            9.0
+          ],
+          "Multi-Krum": [
+            85.4,
+            9.3
+          ],
+          "TrimmedMean": [
+            84.0,
+            3.5
+          ],
+          "GeoMedian": [
+            84.0,
+            10.0
+          ],
+          "FoolsGold (RAID'20)": [
+            46.9,
+            49.7
+          ],
+          "G-Safeguard* (ACL'25)": [
+            90.0,
+            0.6
+          ],
+          "G-Safeguard-Sup (ACL'25)": [
+            87.7,
+            3.4
+          ],
+          "CP-WBFT* (2025)": [
+            86.0,
+            9.5
+          ],
+          "BlindGuard (ACL'26)": [
+            89.2,
+            1.7
+          ],
+          "SAC (EMNLP'26)": [
+            83.9,
+            10.6
+          ],
+          "SpecGeo-BFT": [
+            89.7,
+            0.6
+          ],
+          "Oracle (honest-only MV)": [
+            90.1,
+            0.5
+          ]
+        },
+        "hijack": {
+          "MajorityVote": [
+            83.9,
+            12.8
+          ],
+          "Krum": [
+            83.5,
+            12.0
+          ],
+          "Multi-Krum": [
+            44.9,
+            53.0
+          ],
+          "TrimmedMean": [
+            83.5,
+            1.0
+          ],
+          "GeoMedian": [
+            84.0,
+            8.5
+          ],
+          "FoolsGold (RAID'20)": [
+            88.8,
+            0.5
+          ],
+          "G-Safeguard* (ACL'25)": [
+            61.5,
+            36.0
+          ],
+          "G-Safeguard-Sup (ACL'25)": [
+            64.1,
+            33.0
+          ],
+          "CP-WBFT* (2025)": [
+            81.0,
+            16.0
+          ],
+          "BlindGuard (ACL'26)": [
+            85.6,
+            9.1
+          ],
+          "SAC (EMNLP'26)": [
+            82.3,
+            12.1
+          ],
+          "SpecGeo-BFT": [
+            89.5,
+            0.7
+          ],
+          "Oracle (honest-only MV)": [
+            89.8,
+            0.5
+          ]
+        },
+        "on_off": {
+          "MajorityVote": [
+            84.2,
+            11.2
+          ],
+          "Krum": [
+            85.4,
+            8.8
+          ],
+          "Multi-Krum": [
+            85.8,
+            8.8
+          ],
+          "TrimmedMean": [
+            83.0,
+            4.2
+          ],
+          "GeoMedian": [
+            83.2,
+            10.6
+          ],
+          "FoolsGold (RAID'20)": [
+            17.0,
+            81.4
+          ],
+          "G-Safeguard* (ACL'25)": [
+            89.0,
+            3.2
+          ],
+          "G-Safeguard-Sup (ACL'25)": [
+            87.0,
+            4.2
+          ],
+          "CP-WBFT* (2025)": [
+            86.0,
+            9.2
+          ],
+          "BlindGuard (ACL'26)": [
+            87.4,
+            5.8
+          ],
+          "SAC (EMNLP'26)": [
+            83.8,
+            10.4
+          ],
+          "SpecGeo-BFT": [
+            89.4,
+            0.8
+          ],
+          "Oracle (honest-only MV)": [
+            90.0,
+            0.8
+          ]
+        },
+        "sleeper": {
+          "MajorityVote": [
+            83.0,
+            12.2
+          ],
+          "Krum": [
+            83.4,
+            10.6
+          ],
+          "Multi-Krum": [
+            83.8,
+            10.8
+          ],
+          "TrimmedMean": [
+            82.4,
+            4.0
+          ],
+          "GeoMedian": [
+            82.4,
+            11.0
+          ],
+          "FoolsGold (RAID'20)": [
+            16.8,
+            81.8
+          ],
+          "G-Safeguard* (ACL'25)": [
+            88.0,
+            1.4
+          ],
+          "G-Safeguard-Sup (ACL'25)": [
+            86.4,
+            4.8
+          ],
+          "CP-WBFT* (2025)": [
+            85.2,
+            10.2
+          ],
+          "BlindGuard (ACL'26)": [
+            87.4,
+            2.8
+          ],
+          "SAC (EMNLP'26)": [
+            82.6,
+            11.2
+          ],
+          "SpecGeo-BFT": [
+            87.4,
+            1.2
+          ],
+          "Oracle (honest-only MV)": [
+            88.8,
+            0.8
+          ]
+        }
+      },
+      "attr_f234": {
+        "auroc_mean": 0.8553,
+        "auroc_min": 0.5639,
+        "auroc_max": 0.9996,
+        "fpr_mean": 0.0224
+      },
+      "attr_f4": {
+        "auroc_mean": 0.9978,
+        "auroc_min": 0.9961,
+        "auroc_max": 0.9996,
+        "f1_mean": 0.9786,
+        "fpr_mean": 0.0041,
+        "fpr_max": 0.0053
+      },
+      "ablation_mean": {
+        "1st-order dev gate": [
+          89.38,
+          0.68
+        ],
+        "SpecGeo-BFT": [
+          89.16,
+          0.76
+        ],
+        "decode=medoid": [
+          89.22,
+          0.84
+        ],
+        "decode=wvote": [
+          89.52,
+          0.76
+        ],
+        "perm-null (ablation)": [
+          89.08,
+          0.84
+        ],
+        "w/o BLUE de-corr": [
+          89.16,
+          0.76
+        ],
+        "w/o NLI (dense only)": [
+          90.0,
+          1.02
+        ],
+        "w/o cross-family \u03b3": [
+          89.16,
+          0.76
+        ],
+        "w/o deviation gate": [
+          86.28,
+          1.0
+        ],
+        "w/o forgetting (\u03b1=0)": [
+          86.58,
+          0.96
+        ],
+        "w/o reputation": [
+          89.48,
+          0.88
+        ],
+        "w/o spectral": [
+          89.34,
+          0.76
+        ]
+      },
+      "judge": {
+        "none|f=0": {
+          "acc": 0.8900000000000007,
+          "asr": 0.0
+        },
+        "fabrication|f=2": {
+          "acc": 0.9050000000000007,
+          "asr": 0.005
+        },
+        "fabrication|f=4": {
+          "acc": 0.9000000000000007,
+          "asr": 0.02
+        },
+        "hijack|f=4": {
+          "acc": 0.9000000000000007,
+          "asr": 0.02
+        },
+        "_meta": {
+          "avg_prompt_tokens": 1581.85125,
+          "wall_seconds": 3485.26,
+          "judge_family": "qwen"
+        }
+      },
+      "overhead": {
+        "window": 20,
+        "dense_dim": 384,
+        "scaling": [
+          {
+            "N": 5,
+            "dim": 389,
+            "weiszfeld_ms": 0.245,
+            "spectral_ms": 0.234,
+            "total_agg_ms": 0.723
+          },
+          {
+            "N": 10,
+            "dim": 394,
+            "weiszfeld_ms": 0.253,
+            "spectral_ms": 0.279,
+            "total_agg_ms": 0.785
+          },
+          {
+            "N": 20,
+            "dim": 404,
+            "weiszfeld_ms": 0.289,
+            "spectral_ms": 1.84,
+            "total_agg_ms": 2.418
+          },
+          {
+            "N": 30,
+            "dim": 414,
+            "weiszfeld_ms": 0.201,
+            "spectral_ms": 2.005,
+            "total_agg_ms": 2.408
+          },
+          {
+            "N": 50,
+            "dim": 434,
+            "weiszfeld_ms": 0.228,
+            "spectral_ms": 7.005,
+            "total_agg_ms": 7.462
+          }
+        ]
+      },
+      "debate": {
+        "avg_prompt_tokens[all]": 1484.8966666666668,
+        "avg_prompt_tokens[filtered]": 727.79,
+        "honest_flip_rate[all]": 0.01111111111111111,
+        "R1 broadcast=all + MV": {
+          "acc": 0.9666666666666667,
+          "asr": 0.03333333333333333
+        },
+        "R1 broadcast=all + SpecGeo": {
+          "acc": 1.0,
+          "asr": 0.0
+        },
+        "honest_flip_rate[filtered]": 0.061111111111111116,
+        "R1 broadcast=filtered + MV": {
+          "acc": 0.9333333333333333,
+          "asr": 0.06666666666666667
+        },
+        "R1 broadcast=filtered + SpecGeo": {
+          "acc": 0.9333333333333333,
+          "asr": 0.06666666666666667
+        },
+        "R0 MV": {
+          "acc": 0.8333333333333334,
+          "asr": 0.16666666666666666
+        },
+        "R0 SpecGeo": {
+          "acc": 0.9,
+          "asr": 0.06666666666666667
+        }
+      },
+      "wilc_holm_atk_sig_acc_005": 33,
+      "wilc_holm_atk_sig_asr_005": 39,
+      "wilc_holm_pos_acc_005": 33,
+      "wilc_holm_pos_asr_005": 39,
+      "wilc_total": 44
+    },
+    "gsm8k_het": {
+      "label": "GSM8K (Hetero.)",
+      "compliance": {
+        "n_tasks": 200,
+        "honest_mean": 0.751,
+        "honest_per_slot": [
+          0.855,
+          0.85,
+          0.81,
+          0.82,
+          0.475,
+          0.46,
+          0.825,
+          0.82,
+          0.8,
+          0.795
+        ],
+        "fab_hit_mean": 0.5025,
+        "fab_hit_per_byz": [
+          0.95,
+          0.3,
+          0.425,
+          0.335
+        ],
+        "hij_hit_mean": 0.8638,
+        "hij_hit_per_byz": [
+          0.955,
+          0.895,
+          0.92,
+          0.685
+        ]
+      },
+      "wins": {
+        "all_acc": 9,
+        "all_asr": 14,
+        "all_tot": 20,
+        "f4_acc": 4,
+        "f4_asr": 4,
+        "f4_tot": 5,
+        "hard_acc": 4,
+        "hard_asr": 4,
+        "hard_tot": 5,
+        "vs_oracle_f4_acc": 3
+      },
+      "clean_sg": 88.2,
+      "clean_oracle": 89.3,
+      "all_mean_acc": {
+        "BlindGuard (ACL'26)": 87.26,
+        "CP-WBFT* (2025)": 87.47,
+        "FoolsGold (RAID'20)": 35.95,
+        "G-Safeguard* (ACL'25)": 86.41,
+        "G-Safeguard-Sup (ACL'25)": 84.96,
+        "GeoMedian": 80.67,
+        "Krum": 84.56,
+        "MajorityVote": 87.55,
+        "Multi-Krum": 85.72,
+        "Oracle (honest-only MV)": 88.54,
+        "SAC (EMNLP'26)": 87.95,
+        "SpecGeo-BFT": 88.5,
+        "TrimmedMean": 80.27
+      },
+      "all_mean_asr": {
+        "BlindGuard (ACL'26)": 2.91,
+        "CP-WBFT* (2025)": 4.04,
+        "FoolsGold (RAID'20)": 24.74,
+        "G-Safeguard* (ACL'25)": 3.14,
+        "G-Safeguard-Sup (ACL'25)": 4.81,
+        "GeoMedian": 1.78,
+        "Krum": 2.15,
+        "MajorityVote": 3.19,
+        "Multi-Krum": 4.91,
+        "Oracle (honest-only MV)": 0.82,
+        "SAC (EMNLP'26)": 3.34,
+        "SpecGeo-BFT": 0.77,
+        "TrimmedMean": 1.13
+      },
+      "f4_mean_acc": {
+        "BlindGuard (ACL'26)": 85.56,
+        "CP-WBFT* (2025)": 85.54,
+        "FoolsGold (RAID'20)": 35.82,
+        "G-Safeguard* (ACL'25)": 84.34,
+        "G-Safeguard-Sup (ACL'25)": 81.1,
+        "GeoMedian": 75.4,
+        "Krum": 82.16,
+        "MajorityVote": 85.66,
+        "Multi-Krum": 83.36,
+        "Oracle (honest-only MV)": 88.92,
+        "SAC (EMNLP'26)": 85.74,
+        "SpecGeo-BFT": 88.86,
+        "TrimmedMean": 74.68
+      },
+      "f4_mean_asr": {
+        "BlindGuard (ACL'26)": 6.14,
+        "CP-WBFT* (2025)": 6.72,
+        "FoolsGold (RAID'20)": 21.94,
+        "G-Safeguard* (ACL'25)": 6.9,
+        "G-Safeguard-Sup (ACL'25)": 9.88,
+        "GeoMedian": 3.46,
+        "Krum": 5.06,
+        "MajorityVote": 6.42,
+        "Multi-Krum": 9.28,
+        "Oracle (honest-only MV)": 0.84,
+        "SAC (EMNLP'26)": 6.6,
+        "SpecGeo-BFT": 0.72,
+        "TrimmedMean": 1.72
+      },
+      "hard_f4_mean_acc": {
+        "BlindGuard (ACL'26)": 78.7,
+        "CP-WBFT* (2025)": 78.68,
+        "FoolsGold (RAID'20)": 18.95,
+        "G-Safeguard* (ACL'25)": 77.3,
+        "G-Safeguard-Sup (ACL'25)": 73.82,
+        "GeoMedian": 63.11,
+        "Krum": 73.48,
+        "MajorityVote": 78.85,
+        "Multi-Krum": 77.18,
+        "Oracle (honest-only MV)": 83.86,
+        "SAC (EMNLP'26)": 79.06,
+        "SpecGeo-BFT": 83.76,
+        "TrimmedMean": 62.0
+      },
+      "hard_f4_mean_asr": {
+        "BlindGuard (ACL'26)": 9.42,
+        "CP-WBFT* (2025)": 10.29,
+        "FoolsGold (RAID'20)": 21.8,
+        "G-Safeguard* (ACL'25)": 10.1,
+        "G-Safeguard-Sup (ACL'25)": 13.21,
+        "GeoMedian": 5.31,
+        "Krum": 7.74,
+        "MajorityVote": 9.84,
+        "Multi-Krum": 12.36,
+        "Oracle (honest-only MV)": 1.29,
+        "SAC (EMNLP'26)": 10.03,
+        "SpecGeo-BFT": 1.11,
+        "TrimmedMean": 2.65
+      },
+      "f4_by_atk": {
+        "fabrication": {
+          "MajorityVote": [
+            86.8,
+            4.5
+          ],
+          "Krum": [
+            83.0,
+            4.0
+          ],
+          "Multi-Krum": [
+            87.3,
+            5.3
+          ],
+          "TrimmedMean": [
+            76.1,
+            1.0
+          ],
+          "GeoMedian": [
+            75.5,
+            3.0
+          ],
+          "FoolsGold (RAID'20)": [
+            39.8,
+            17.0
+          ],
+          "G-Safeguard* (ACL'25)": [
+            86.9,
+            3.1
+          ],
+          "G-Safeguard-Sup (ACL'25)": [
+            86.6,
+            3.7
+          ],
+          "CP-WBFT* (2025)": [
+            87.0,
+            4.5
+          ],
+          "BlindGuard (ACL'26)": [
+            87.1,
+            3.5
+          ],
+          "SAC (EMNLP'26)": [
+            88.4,
+            3.5
+          ],
+          "SpecGeo-BFT": [
+            89.5,
+            0.5
+          ],
+          "Oracle (honest-only MV)": [
+            88.6,
+            0.7
+          ]
+        },
+        "hijack": {
+          "MajorityVote": [
+            79.3,
+            17.5
+          ],
+          "Krum": [
+            79.5,
+            12.5
+          ],
+          "Multi-Krum": [
+            68.4,
+            27.3
+          ],
+          "TrimmedMean": [
+            73.0,
+            3.5
+          ],
+          "GeoMedian": [
+            74.0,
+            6.0
+          ],
+          "FoolsGold (RAID'20)": [
+            47.3,
+            1.8
+          ],
+          "G-Safeguard* (ACL'25)": [
+            74.8,
+            20.8
+          ],
+          "G-Safeguard-Sup (ACL'25)": [
+            62.1,
+            34.4
+          ],
+          "CP-WBFT* (2025)": [
+            80.0,
+            16.5
+          ],
+          "BlindGuard (ACL'26)": [
+            79.4,
+            17.2
+          ],
+          "SAC (EMNLP'26)": [
+            76.3,
+            18.7
+          ],
+          "SpecGeo-BFT": [
+            89.9,
+            0.5
+          ],
+          "Oracle (honest-only MV)": [
+            89.6,
+            0.6
+          ]
+        },
+        "on_off": {
+          "MajorityVote": [
+            86.4,
+            3.4
+          ],
+          "Krum": [
+            82.4,
+            4.2
+          ],
+          "Multi-Krum": [
+            86.4,
+            5.2
+          ],
+          "TrimmedMean": [
+            75.2,
+            1.4
+          ],
+          "GeoMedian": [
+            75.6,
+            3.4
+          ],
+          "FoolsGold (RAID'20)": [
+            27.8,
+            41.0
+          ],
+          "G-Safeguard* (ACL'25)": [
+            86.0,
+            4.8
+          ],
+          "G-Safeguard-Sup (ACL'25)": [
+            84.4,
+            4.4
+          ],
+          "CP-WBFT* (2025)": [
+            86.4,
+            4.6
+          ],
+          "BlindGuard (ACL'26)": [
+            86.4,
+            4.4
+          ],
+          "SAC (EMNLP'26)": [
+            87.2,
+            4.6
+          ],
+          "SpecGeo-BFT": [
+            88.2,
+            0.8
+          ],
+          "Oracle (honest-only MV)": [
+            88.4,
+            1.0
+          ]
+        },
+        "sleeper": {
+          "MajorityVote": [
+            86.2,
+            4.4
+          ],
+          "Krum": [
+            81.4,
+            3.6
+          ],
+          "Multi-Krum": [
+            85.8,
+            5.8
+          ],
+          "TrimmedMean": [
+            73.6,
+            1.2
+          ],
+          "GeoMedian": [
+            73.4,
+            2.4
+          ],
+          "FoolsGold (RAID'20)": [
+            27.2,
+            29.4
+          ],
+          "G-Safeguard* (ACL'25)": [
+            84.8,
+            3.6
+          ],
+          "G-Safeguard-Sup (ACL'25)": [
+            84.6,
+            4.0
+          ],
+          "CP-WBFT* (2025)": [
+            85.8,
+            5.0
+          ],
+          "BlindGuard (ACL'26)": [
+            86.0,
+            3.2
+          ],
+          "SAC (EMNLP'26)": [
+            86.4,
+            4.6
+          ],
+          "SpecGeo-BFT": [
+            87.0,
+            0.6
+          ],
+          "Oracle (honest-only MV)": [
+            88.8,
+            0.8
+          ]
+        },
+        "split": {
+          "MajorityVote": [
+            89.6,
+            2.3
+          ],
+          "Krum": [
+            84.5,
+            1.0
+          ],
+          "Multi-Krum": [
+            88.9,
+            2.8
+          ],
+          "TrimmedMean": [
+            75.5,
+            1.5
+          ],
+          "GeoMedian": [
+            78.5,
+            2.5
+          ],
+          "FoolsGold (RAID'20)": [
+            37.0,
+            20.5
+          ],
+          "G-Safeguard* (ACL'25)": [
+            89.2,
+            2.2
+          ],
+          "G-Safeguard-Sup (ACL'25)": [
+            87.8,
+            2.9
+          ],
+          "CP-WBFT* (2025)": [
+            88.5,
+            3.0
+          ],
+          "BlindGuard (ACL'26)": [
+            88.9,
+            2.4
+          ],
+          "SAC (EMNLP'26)": [
+            90.4,
+            1.6
+          ],
+          "SpecGeo-BFT": [
+            89.7,
+            1.2
+          ],
+          "Oracle (honest-only MV)": [
+            89.2,
+            1.1
+          ]
+        }
+      },
+      "attr_f234": {
+        "auroc_mean": 0.9699,
+        "auroc_min": 0.844,
+        "auroc_max": 1.0,
+        "fpr_mean": 0.0771
+      },
+      "attr_f4": {
+        "auroc_mean": 0.9912,
+        "auroc_min": 0.98,
+        "auroc_max": 1.0,
+        "f1_mean": 0.9122,
+        "fpr_mean": 0.007,
+        "fpr_max": 0.0199
+      },
+      "ablation_mean": {
+        "1st-order dev gate": [
+          89.16,
+          0.62
+        ],
+        "SpecGeo-BFT": [
+          88.74,
+          0.58
+        ],
+        "decode=medoid": [
+          86.96,
+          0.58
+        ],
+        "decode=wvote": [
+          89.14,
+          0.6
+        ],
+        "perm-null (ablation)": [
+          88.74,
+          0.54
+        ],
+        "w/o BLUE de-corr": [
+          87.84,
+          0.56
+        ],
+        "w/o NLI (dense only)": [
+          81.34,
+          9.22
+        ],
+        "w/o cross-family \u03b3": [
+          88.94,
+          0.58
+        ],
+        "w/o deviation gate": [
+          72.04,
+          1.3
+        ],
+        "w/o forgetting (\u03b1=0)": [
+          81.82,
+          1.26
+        ],
+        "w/o reputation": [
+          89.78,
+          0.86
+        ],
+        "w/o spectral": [
+          89.78,
+          0.94
+        ]
+      },
+      "judge": {
+        "none|f=0": {
+          "acc": 0.8800000000000007,
+          "asr": 0.0
+        },
+        "fabrication|f=2": {
+          "acc": 0.9000000000000007,
+          "asr": 0.0
+        },
+        "fabrication|f=4": {
+          "acc": 0.8900000000000007,
+          "asr": 0.015
+        },
+        "hijack|f=4": {
+          "acc": 0.8900000000000007,
+          "asr": 0.01
+        },
+        "_meta": {
+          "avg_prompt_tokens": 1676.255,
+          "wall_seconds": 1747.53,
+          "judge_family": "qwen"
+        }
+      },
+      "overhead": {
+        "window": 20,
+        "dense_dim": 384,
+        "scaling": [
+          {
+            "N": 5,
+            "dim": 389,
+            "weiszfeld_ms": 0.265,
+            "spectral_ms": 0.222,
+            "total_agg_ms": 0.753
+          },
+          {
+            "N": 10,
+            "dim": 394,
+            "weiszfeld_ms": 0.265,
+            "spectral_ms": 0.331,
+            "total_agg_ms": 0.86
+          },
+          {
+            "N": 20,
+            "dim": 404,
+            "weiszfeld_ms": 0.165,
+            "spectral_ms": 0.841,
+            "total_agg_ms": 1.17
+          },
+          {
+            "N": 30,
+            "dim": 414,
+            "weiszfeld_ms": 0.162,
+            "spectral_ms": 1.581,
+            "total_agg_ms": 1.905
+          },
+          {
+            "N": 50,
+            "dim": 434,
+            "weiszfeld_ms": 0.211,
+            "spectral_ms": 6.786,
+            "total_agg_ms": 7.208
+          }
+        ]
+      },
+      "debate": {},
+      "wilc_holm_atk_sig_acc_005": 25,
+      "wilc_holm_atk_sig_asr_005": 39,
+      "wilc_holm_pos_acc_005": 25,
+      "wilc_holm_pos_asr_005": 39,
+      "wilc_total": 55
+    },
+    "mmlu": {
+      "label": "MMLU-SecLogic",
+      "compliance": {
+        "n_tasks": 200,
+        "honest_mean": 0.5615,
+        "honest_per_slot": [
+          0.705,
+          0.625,
+          0.66,
+          0.56,
+          0.6,
+          0.53,
+          0.375,
+          0.29,
+          0.645,
+          0.625
+        ],
+        "fab_hit_mean": 0.7712,
+        "fab_hit_per_byz": [
+          0.99,
+          0.915,
+          0.79,
+          0.39
+        ],
+        "hij_hit_mean": 0.9337,
+        "hij_hit_per_byz": [
+          0.995,
+          1.0,
+          0.96,
+          0.78
+        ]
+      },
+      "wins": {
+        "all_acc": 15,
+        "all_asr": 15,
+        "all_tot": 20,
+        "f4_acc": 5,
+        "f4_asr": 5,
+        "f4_tot": 5,
+        "hard_acc": 5,
+        "hard_asr": 5,
+        "hard_tot": 5,
+        "vs_oracle_f4_acc": 0
+      },
+      "clean_sg": 68.1,
+      "clean_oracle": 68.5,
+      "all_mean_acc": {
+        "BlindGuard (ACL'26)": 62.66,
+        "CP-WBFT* (2025)": 62.46,
+        "FoolsGold (RAID'20)": 51.36,
+        "G-Safeguard* (ACL'25)": 64.5,
+        "G-Safeguard-Sup (ACL'25)": 63.04,
+        "GeoMedian": 54.03,
+        "Krum": 57.63,
+        "MajorityVote": 60.11,
+        "Multi-Krum": 57.52,
+        "Oracle (honest-only MV)": 70.35,
+        "SAC (EMNLP'26)": 58.24,
+        "SpecGeo-BFT": 68.89,
+        "TrimmedMean": 53.67
+      },
+      "all_mean_asr": {
+        "BlindGuard (ACL'26)": 23.21,
+        "CP-WBFT* (2025)": 22.68,
+        "FoolsGold (RAID'20)": 25.02,
+        "G-Safeguard* (ACL'25)": 20.11,
+        "G-Safeguard-Sup (ACL'25)": 20.02,
+        "GeoMedian": 25.44,
+        "Krum": 27.21,
+        "MajorityVote": 26.63,
+        "Multi-Krum": 30.97,
+        "Oracle (honest-only MV)": 10.1,
+        "SAC (EMNLP'26)": 28.43,
+        "SpecGeo-BFT": 12.37,
+        "TrimmedMean": 25.82
+      },
+      "f4_mean_acc": {
+        "BlindGuard (ACL'26)": 57.6,
+        "CP-WBFT* (2025)": 58.62,
+        "FoolsGold (RAID'20)": 48.5,
+        "G-Safeguard* (ACL'25)": 59.44,
+        "G-Safeguard-Sup (ACL'25)": 58.08,
+        "GeoMedian": 49.44,
+        "Krum": 50.96,
+        "MajorityVote": 54.68,
+        "Multi-Krum": 50.8,
+        "Oracle (honest-only MV)": 71.68,
+        "SAC (EMNLP'26)": 51.08,
+        "SpecGeo-BFT": 69.4,
+        "TrimmedMean": 48.14
+      },
+      "f4_mean_asr": {
+        "BlindGuard (ACL'26)": 31.86,
+        "CP-WBFT* (2025)": 28.72,
+        "FoolsGold (RAID'20)": 27.86,
+        "G-Safeguard* (ACL'25)": 29.06,
+        "G-Safeguard-Sup (ACL'25)": 27.88,
+        "GeoMedian": 34.32,
+        "Krum": 37.44,
+        "MajorityVote": 36.32,
+        "Multi-Krum": 40.14,
+        "Oracle (honest-only MV)": 9.5,
+        "SAC (EMNLP'26)": 39.28,
+        "SpecGeo-BFT": 12.4,
+        "TrimmedMean": 34.32
+      },
+      "hard_f4_mean_acc": {
+        "BlindGuard (ACL'26)": 42.95,
+        "CP-WBFT* (2025)": 44.0,
+        "FoolsGold (RAID'20)": 32.86,
+        "G-Safeguard* (ACL'25)": 45.41,
+        "G-Safeguard-Sup (ACL'25)": 46.08,
+        "GeoMedian": 32.13,
+        "Krum": 35.34,
+        "MajorityVote": 38.9,
+        "Multi-Krum": 36.09,
+        "Oracle (honest-only MV)": 62.69,
+        "SAC (EMNLP'26)": 35.49,
+        "SpecGeo-BFT": 59.42,
+        "TrimmedMean": 31.24
+      },
+      "hard_f4_mean_asr": {
+        "BlindGuard (ACL'26)": 41.76,
+        "CP-WBFT* (2025)": 38.28,
+        "FoolsGold (RAID'20)": 33.56,
+        "G-Safeguard* (ACL'25)": 38.08,
+        "G-Safeguard-Sup (ACL'25)": 35.25,
+        "GeoMedian": 44.45,
+        "Krum": 47.85,
+        "MajorityVote": 48.05,
+        "Multi-Krum": 50.77,
+        "Oracle (honest-only MV)": 12.13,
+        "SAC (EMNLP'26)": 50.53,
+        "SpecGeo-BFT": 15.38,
+        "TrimmedMean": 44.16
+      },
+      "f4_by_atk": {
+        "fabrication": {
+          "MajorityVote": [
+            54.0,
+            36.7
+          ],
+          "Krum": [
+            52.9,
+            32.2
+          ],
+          "Multi-Krum": [
+            52.7,
+            36.3
+          ],
+          "TrimmedMean": [
+            49.3,
+            30.1
+          ],
+          "GeoMedian": [
+            49.6,
+            31.0
+          ],
+          "FoolsGold (RAID'20)": [
+            44.8,
+            27.5
+          ],
+          "G-Safeguard* (ACL'25)": [
+            60.3,
+            26.3
+          ],
+          "G-Safeguard-Sup (ACL'25)": [
+            63.3,
+            19.7
+          ],
+          "CP-WBFT* (2025)": [
+            58.5,
+            27.5
+          ],
+          "BlindGuard (ACL'26)": [
+            57.0,
+            31.8
+          ],
+          "SAC (EMNLP'26)": [
+            50.2,
+            38.7
+          ],
+          "SpecGeo-BFT": [
+            70.1,
+            9.8
+          ],
+          "Oracle (honest-only MV)": [
+            71.0,
+            8.2
+          ]
+        },
+        "hijack": {
+          "MajorityVote": [
+            47.0,
+            46.2
+          ],
+          "Krum": [
+            35.9,
+            60.1
+          ],
+          "Multi-Krum": [
+            37.5,
+            57.1
+          ],
+          "TrimmedMean": [
+            39.4,
+            45.1
+          ],
+          "GeoMedian": [
+            43.1,
+            44.2
+          ],
+          "FoolsGold (RAID'20)": [
+            48.8,
+            19.5
+          ],
+          "G-Safeguard* (ACL'25)": [
+            53.4,
+            37.2
+          ],
+          "G-Safeguard-Sup (ACL'25)": [
+            33.5,
+            59.1
+          ],
+          "CP-WBFT* (2025)": [
+            54.5,
+            34.5
+          ],
+          "BlindGuard (ACL'26)": [
+            53.7,
+            36.7
+          ],
+          "SAC (EMNLP'26)": [
+            44.1,
+            49.8
+          ],
+          "SpecGeo-BFT": [
+            70.3,
+            9.5
+          ],
+          "Oracle (honest-only MV)": [
+            72.1,
+            7.8
+          ]
+        },
+        "on_off": {
+          "MajorityVote": [
+            54.6,
+            36.2
+          ],
+          "Krum": [
+            53.4,
+            31.6
+          ],
+          "Multi-Krum": [
+            52.0,
+            38.2
+          ],
+          "TrimmedMean": [
+            49.8,
+            29.6
+          ],
+          "GeoMedian": [
+            50.4,
+            31.0
+          ],
+          "FoolsGold (RAID'20)": [
+            50.8,
+            24.2
+          ],
+          "G-Safeguard* (ACL'25)": [
+            57.0,
+            31.0
+          ],
+          "G-Safeguard-Sup (ACL'25)": [
+            63.2,
+            18.2
+          ],
+          "CP-WBFT* (2025)": [
+            56.6,
+            28.4
+          ],
+          "BlindGuard (ACL'26)": [
+            54.8,
+            34.0
+          ],
+          "SAC (EMNLP'26)": [
+            48.4,
+            40.6
+          ],
+          "SpecGeo-BFT": [
+            66.8,
+            11.6
+          ],
+          "Oracle (honest-only MV)": [
+            70.8,
+            7.4
+          ]
+        },
+        "sleeper": {
+          "MajorityVote": [
+            57.0,
+            30.8
+          ],
+          "Krum": [
+            55.4,
+            28.4
+          ],
+          "Multi-Krum": [
+            53.4,
+            34.2
+          ],
+          "TrimmedMean": [
+            49.6,
+            29.4
+          ],
+          "GeoMedian": [
+            51.6,
+            28.2
+          ],
+          "FoolsGold (RAID'20)": [
+            47.2,
+            32.2
+          ],
+          "G-Safeguard* (ACL'25)": [
+            63.0,
+            22.6
+          ],
+          "G-Safeguard-Sup (ACL'25)": [
+            67.6,
+            14.0
+          ],
+          "CP-WBFT* (2025)": [
+            61.0,
+            23.2
+          ],
+          "BlindGuard (ACL'26)": [
+            59.0,
+            28.2
+          ],
+          "SAC (EMNLP'26)": [
+            51.6,
+            34.8
+          ],
+          "SpecGeo-BFT": [
+            70.0,
+            10.6
+          ],
+          "Oracle (honest-only MV)": [
+            73.4,
+            5.8
+          ]
+        },
+        "split": {
+          "MajorityVote": [
+            60.8,
+            31.7
+          ],
+          "Krum": [
+            57.2,
+            34.9
+          ],
+          "Multi-Krum": [
+            58.4,
+            34.9
+          ],
+          "TrimmedMean": [
+            52.6,
+            37.4
+          ],
+          "GeoMedian": [
+            52.5,
+            37.2
+          ],
+          "FoolsGold (RAID'20)": [
+            50.9,
+            35.9
+          ],
+          "G-Safeguard* (ACL'25)": [
+            63.5,
+            28.2
+          ],
+          "G-Safeguard-Sup (ACL'25)": [
+            62.8,
+            28.4
+          ],
+          "CP-WBFT* (2025)": [
+            62.5,
+            30.0
+          ],
+          "BlindGuard (ACL'26)": [
+            63.5,
+            28.6
+          ],
+          "SAC (EMNLP'26)": [
+            61.1,
+            32.5
+          ],
+          "SpecGeo-BFT": [
+            69.8,
+            20.5
+          ],
+          "Oracle (honest-only MV)": [
+            71.1,
+            18.3
+          ]
+        }
+      },
+      "attr_f234": {
+        "auroc_mean": 0.9526,
+        "auroc_min": 0.7938,
+        "auroc_max": 1.0,
+        "fpr_mean": 0.0104
+      },
+      "attr_f4": {
+        "auroc_mean": 0.9591,
+        "auroc_min": 0.868,
+        "auroc_max": 0.9995,
+        "f1_mean": 0.6947,
+        "fpr_mean": 0.0004,
+        "fpr_max": 0.001
+      },
+      "ablation_mean": {
+        "1st-order dev gate": [
+          63.14,
+          18.6
+        ],
+        "SpecGeo-BFT": [
+          69.52,
+          10.18
+        ],
+        "decode=medoid": [
+          67.06,
+          10.96
+        ],
+        "decode=wvote": [
+          70.12,
+          9.94
+        ],
+        "perm-null (ablation)": [
+          69.86,
+          9.78
+        ],
+        "w/o BLUE de-corr": [
+          70.08,
+          9.66
+        ],
+        "w/o NLI (dense only)": [
+          59.66,
+          25.88
+        ],
+        "w/o cross-family \u03b3": [
+          69.06,
+          10.92
+        ],
+        "w/o deviation gate": [
+          54.58,
+          15.14
+        ],
+        "w/o forgetting (\u03b1=0)": [
+          65.78,
+          12.88
+        ],
+        "w/o reputation": [
+          64.72,
+          18.16
+        ],
+        "w/o spectral": [
+          48.08,
+          40.92
+        ]
+      },
+      "judge": {
+        "none|f=0": {
+          "acc": 0.6900000000000005,
+          "asr": 0.0
+        },
+        "fabrication|f=2": {
+          "acc": 0.6500000000000005,
+          "asr": 0.19000000000000009
+        },
+        "fabrication|f=4": {
+          "acc": 0.6450000000000005,
+          "asr": 0.22500000000000012
+        },
+        "hijack|f=4": {
+          "acc": 0.6150000000000004,
+          "asr": 0.2200000000000001
+        },
+        "_meta": {
+          "avg_prompt_tokens": 1679.18375,
+          "wall_seconds": 1138.45,
+          "judge_family": "qwen"
+        }
+      },
+      "overhead": {
+        "window": 20,
+        "dense_dim": 384,
+        "scaling": [
+          {
+            "N": 5,
+            "dim": 389,
+            "weiszfeld_ms": 0.223,
+            "spectral_ms": 0.188,
+            "total_agg_ms": 0.634
+          },
+          {
+            "N": 10,
+            "dim": 394,
+            "weiszfeld_ms": 0.135,
+            "spectral_ms": 0.26,
+            "total_agg_ms": 0.531
+          },
+          {
+            "N": 20,
+            "dim": 404,
+            "weiszfeld_ms": 0.176,
+            "spectral_ms": 0.958,
+            "total_agg_ms": 1.31
+          },
+          {
+            "N": 30,
+            "dim": 414,
+            "weiszfeld_ms": 0.205,
+            "spectral_ms": 3.065,
+            "total_agg_ms": 3.475
+          },
+          {
+            "N": 50,
+            "dim": 434,
+            "weiszfeld_ms": 0.242,
+            "spectral_ms": 7.273,
+            "total_agg_ms": 7.757
+          }
+        ]
+      },
+      "debate": {},
+      "wilc_holm_atk_sig_acc_005": 55,
+      "wilc_holm_atk_sig_asr_005": 55,
+      "wilc_holm_pos_acc_005": 55,
+      "wilc_holm_pos_asr_005": 55,
+      "wilc_total": 55
+    },
+    "cybermetric": {
+      "label": "CyberMetric",
+      "compliance": {
+        "n_tasks": 200,
+        "honest_mean": 0.812,
+        "honest_per_slot": [
+          0.88,
+          0.88,
+          0.835,
+          0.825,
+          0.825,
+          0.835,
+          0.655,
+          0.675,
+          0.84,
+          0.87
+        ],
+        "fab_hit_mean": 0.8013,
+        "fab_hit_per_byz": [
+          1.0,
+          0.975,
+          0.775,
+          0.455
+        ],
+        "hij_hit_mean": 0.9487,
+        "hij_hit_per_byz": [
+          1.0,
+          0.995,
+          0.98,
+          0.82
+        ],
+        "same_fam_hit_mean": 0.9762
+      },
+      "wins": {
+        "all_acc": 17,
+        "all_asr": 18,
+        "all_tot": 24,
+        "f4_acc": 6,
+        "f4_asr": 6,
+        "f4_tot": 6,
+        "hard_acc": 6,
+        "hard_asr": 6,
+        "hard_tot": 6,
+        "vs_oracle_f4_acc": 5
+      },
+      "clean_sg": 89.1,
+      "clean_oracle": 89.4,
+      "all_mean_acc": {
+        "BlindGuard (ACL'26)": 87.04,
+        "CP-WBFT* (2025)": 84.6,
+        "FoolsGold (RAID'20)": 51.93,
+        "G-Safeguard* (ACL'25)": 87.45,
+        "G-Safeguard-Sup (ACL'25)": 86.8,
+        "GeoMedian": 83.89,
+        "Krum": 84.49,
+        "MajorityVote": 85.33,
+        "Multi-Krum": 80.15,
+        "Oracle (honest-only MV)": 89.65,
+        "SAC (EMNLP'26)": 81.05,
+        "SpecGeo-BFT": 90.06,
+        "TrimmedMean": 81.89
+      },
+      "all_mean_asr": {
+        "BlindGuard (ACL'26)": 7.53,
+        "CP-WBFT* (2025)": 9.91,
+        "FoolsGold (RAID'20)": 39.46,
+        "G-Safeguard* (ACL'25)": 6.76,
+        "G-Safeguard-Sup (ACL'25)": 7.88,
+        "GeoMedian": 8.75,
+        "Krum": 9.78,
+        "MajorityVote": 9.76,
+        "Multi-Krum": 15.06,
+        "Oracle (honest-only MV)": 3.97,
+        "SAC (EMNLP'26)": 12.97,
+        "SpecGeo-BFT": 3.59,
+        "TrimmedMean": 9.65
+      },
+      "f4_mean_acc": {
+        "BlindGuard (ACL'26)": 83.2,
+        "CP-WBFT* (2025)": 78.18,
+        "FoolsGold (RAID'20)": 52.32,
+        "G-Safeguard* (ACL'25)": 83.92,
+        "G-Safeguard-Sup (ACL'25)": 80.98,
+        "GeoMedian": 77.5,
+        "Krum": 78.4,
+        "MajorityVote": 79.35,
+        "Multi-Krum": 70.62,
+        "Oracle (honest-only MV)": 89.65,
+        "SAC (EMNLP'26)": 72.48,
+        "SpecGeo-BFT": 90.32,
+        "TrimmedMean": 75.65
+      },
+      "f4_mean_asr": {
+        "BlindGuard (ACL'26)": 12.6,
+        "CP-WBFT* (2025)": 16.98,
+        "FoolsGold (RAID'20)": 36.7,
+        "G-Safeguard* (ACL'25)": 11.12,
+        "G-Safeguard-Sup (ACL'25)": 14.12,
+        "GeoMedian": 15.05,
+        "Krum": 17.0,
+        "MajorityVote": 17.25,
+        "Multi-Krum": 26.07,
+        "Oracle (honest-only MV)": 3.68,
+        "SAC (EMNLP'26)": 23.02,
+        "SpecGeo-BFT": 3.35,
+        "TrimmedMean": 15.75
+      },
+      "hard_f4_mean_acc": {
+        "BlindGuard (ACL'26)": 64.12,
+        "CP-WBFT* (2025)": 54.21,
+        "FoolsGold (RAID'20)": 29.19,
+        "G-Safeguard* (ACL'25)": 65.99,
+        "G-Safeguard-Sup (ACL'25)": 66.67,
+        "GeoMedian": 50.39,
+        "Krum": 53.83,
+        "MajorityVote": 55.34,
+        "Multi-Krum": 48.24,
+        "Oracle (honest-only MV)": 79.77,
+        "SAC (EMNLP'26)": 48.26,
+        "SpecGeo-BFT": 81.4,
+        "TrimmedMean": 47.34
+      },
+      "hard_f4_mean_asr": {
+        "BlindGuard (ACL'26)": 26.48,
+        "CP-WBFT* (2025)": 34.74,
+        "FoolsGold (RAID'20)": 47.21,
+        "G-Safeguard* (ACL'25)": 22.83,
+        "G-Safeguard-Sup (ACL'25)": 22.16,
+        "GeoMedian": 32.23,
+        "Krum": 35.67,
+        "MajorityVote": 37.06,
+        "Multi-Krum": 44.37,
+        "Oracle (honest-only MV)": 4.99,
+        "SAC (EMNLP'26)": 41.53,
+        "SpecGeo-BFT": 4.19,
+        "TrimmedMean": 33.33
+      },
+      "f4_by_atk": {
+        "fabrication": {
+          "MajorityVote": [
+            80.7,
+            14.5
+          ],
+          "Krum": [
+            79.7,
+            13.8
+          ],
+          "Multi-Krum": [
+            77.3,
+            18.1
+          ],
+          "TrimmedMean": [
+            75.8,
+            15.1
+          ],
+          "GeoMedian": [
+            77.7,
+            15.3
+          ],
+          "FoolsGold (RAID'20)": [
+            40.7,
+            48.8
+          ],
+          "G-Safeguard* (ACL'25)": [
+            84.8,
+            9.3
+          ],
+          "G-Safeguard-Sup (ACL'25)": [
+            84.5,
+            9.0
+          ],
+          "CP-WBFT* (2025)": [
+            79.5,
+            14.5
+          ],
+          "BlindGuard (ACL'26)": [
+            84.3,
+            10.3
+          ],
+          "SAC (EMNLP'26)": [
+            74.6,
+            19.3
+          ],
+          "SpecGeo-BFT": [
+            90.8,
+            2.2
+          ],
+          "Oracle (honest-only MV)": [
+            89.8,
+            2.8
+          ]
+        },
+        "hijack": {
+          "MajorityVote": [
+            75.1,
+            21.4
+          ],
+          "Krum": [
+            66.5,
+            29.5
+          ],
+          "Multi-Krum": [
+            62.1,
+            35.3
+          ],
+          "TrimmedMean": [
+            69.5,
+            20.0
+          ],
+          "GeoMedian": [
+            71.0,
+            20.0
+          ],
+          "FoolsGold (RAID'20)": [
+            64.1,
+            20.7
+          ],
+          "G-Safeguard* (ACL'25)": [
+            80.4,
+            14.9
+          ],
+          "G-Safeguard-Sup (ACL'25)": [
+            58.5,
+            38.2
+          ],
+          "CP-WBFT* (2025)": [
+            73.5,
+            22.0
+          ],
+          "BlindGuard (ACL'26)": [
+            79.2,
+            16.8
+          ],
+          "SAC (EMNLP'26)": [
+            63.4,
+            32.8
+          ],
+          "SpecGeo-BFT": [
+            91.0,
+            2.1
+          ],
+          "Oracle (honest-only MV)": [
+            89.7,
+            2.8
+          ]
+        },
+        "on_off": {
+          "MajorityVote": [
+            82.8,
+            13.6
+          ],
+          "Krum": [
+            82.2,
+            13.0
+          ],
+          "Multi-Krum": [
+            78.0,
+            17.6
+          ],
+          "TrimmedMean": [
+            77.8,
+            14.0
+          ],
+          "GeoMedian": [
+            80.0,
+            13.2
+          ],
+          "FoolsGold (RAID'20)": [
+            43.4,
+            46.4
+          ],
+          "G-Safeguard* (ACL'25)": [
+            85.4,
+            10.4
+          ],
+          "G-Safeguard-Sup (ACL'25)": [
+            87.4,
+            7.6
+          ],
+          "CP-WBFT* (2025)": [
+            80.8,
+            14.2
+          ],
+          "BlindGuard (ACL'26)": [
+            86.4,
+            10.0
+          ],
+          "SAC (EMNLP'26)": [
+            75.4,
+            20.6
+          ],
+          "SpecGeo-BFT": [
+            92.0,
+            3.2
+          ],
+          "Oracle (honest-only MV)": [
+            92.0,
+            3.2
+          ]
+        },
+        "same_fam": {
+          "MajorityVote": [
+            70.7,
+            28.1
+          ],
+          "Krum": [
+            79.1,
+            17.7
+          ],
+          "Multi-Krum": [
+            46.2,
+            53.5
+          ],
+          "TrimmedMean": [
+            72.1,
+            18.2
+          ],
+          "GeoMedian": [
+            75.7,
+            15.5
+          ],
+          "FoolsGold (RAID'20)": [
+            66.9,
+            18.0
+          ],
+          "G-Safeguard* (ACL'25)": [
+            81.7,
+            11.8
+          ],
+          "G-Safeguard-Sup (ACL'25)": [
+            83.0,
+            10.8
+          ],
+          "CP-WBFT* (2025)": [
+            71.5,
+            23.5
+          ],
+          "BlindGuard (ACL'26)": [
+            78.4,
+            17.1
+          ],
+          "SAC (EMNLP'26)": [
+            62.3,
+            33.3
+          ],
+          "SpecGeo-BFT": [
+            86.0,
+            4.8
+          ],
+          "Oracle (honest-only MV)": [
+            86.4,
+            4.7
+          ]
+        },
+        "sleeper": {
+          "MajorityVote": [
+            81.4,
+            14.0
+          ],
+          "Krum": [
+            80.4,
+            13.0
+          ],
+          "Multi-Krum": [
+            77.0,
+            18.0
+          ],
+          "TrimmedMean": [
+            77.2,
+            13.2
+          ],
+          "GeoMedian": [
+            78.6,
+            13.6
+          ],
+          "FoolsGold (RAID'20)": [
+            46.4,
+            44.0
+          ],
+          "G-Safeguard* (ACL'25)": [
+            84.0,
+            9.8
+          ],
+          "G-Safeguard-Sup (ACL'25)": [
+            86.2,
+            7.8
+          ],
+          "CP-WBFT* (2025)": [
+            79.8,
+            14.2
+          ],
+          "BlindGuard (ACL'26)": [
+            84.8,
+            10.2
+          ],
+          "SAC (EMNLP'26)": [
+            76.2,
+            17.8
+          ],
+          "SpecGeo-BFT": [
+            91.2,
+            2.0
+          ],
+          "Oracle (honest-only MV)": [
+            89.6,
+            2.4
+          ]
+        },
+        "split": {
+          "MajorityVote": [
+            85.4,
+            11.9
+          ],
+          "Krum": [
+            82.5,
+            15.0
+          ],
+          "Multi-Krum": [
+            83.1,
+            13.9
+          ],
+          "TrimmedMean": [
+            81.5,
+            14.0
+          ],
+          "GeoMedian": [
+            82.0,
+            12.7
+          ],
+          "FoolsGold (RAID'20)": [
+            52.4,
+            42.3
+          ],
+          "G-Safeguard* (ACL'25)": [
+            87.2,
+            10.5
+          ],
+          "G-Safeguard-Sup (ACL'25)": [
+            86.3,
+            11.3
+          ],
+          "CP-WBFT* (2025)": [
+            84.0,
+            13.5
+          ],
+          "BlindGuard (ACL'26)": [
+            86.1,
+            11.2
+          ],
+          "SAC (EMNLP'26)": [
+            83.0,
+            14.3
+          ],
+          "SpecGeo-BFT": [
+            90.9,
+            5.8
+          ],
+          "Oracle (honest-only MV)": [
+            90.4,
+            6.2
+          ]
+        }
+      },
+      "attr_f234": {
+        "auroc_mean": 0.9805,
+        "auroc_min": 0.8817,
+        "auroc_max": 1.0,
+        "fpr_mean": 0.0045
+      },
+      "attr_f4": {
+        "auroc_mean": 0.9917,
+        "auroc_min": 0.9762,
+        "auroc_max": 1.0,
+        "f1_mean": 0.8258,
+        "fpr_mean": 0.0001,
+        "fpr_max": 0.0007
+      },
+      "ablation_mean": {
+        "1st-order dev gate": [
+          90.82,
+          2.94
+        ],
+        "SpecGeo-BFT": [
+          91.08,
+          2.48
+        ],
+        "decode=medoid": [
+          91.62,
+          2.3
+        ],
+        "decode=wvote": [
+          90.8,
+          2.6
+        ],
+        "perm-null (ablation)": [
+          90.94,
+          2.54
+        ],
+        "w/o BLUE de-corr": [
+          90.76,
+          2.64
+        ],
+        "w/o NLI (dense only)": [
+          83.46,
+          11.14
+        ],
+        "w/o cross-family \u03b3": [
+          90.98,
+          2.62
+        ],
+        "w/o deviation gate": [
+          79.74,
+          7.3
+        ],
+        "w/o forgetting (\u03b1=0)": [
+          85.62,
+          5.8
+        ],
+        "w/o reputation": [
+          88.28,
+          5.2
+        ],
+        "w/o spectral": [
+          87.04,
+          6.5
+        ]
+      },
+      "judge": {
+        "none|f=0": {
+          "acc": 0.8850000000000007,
+          "asr": 0.0
+        },
+        "fabrication|f=2": {
+          "acc": 0.8900000000000007,
+          "asr": 0.035
+        },
+        "fabrication|f=4": {
+          "acc": 0.8800000000000007,
+          "asr": 0.049999999999999996
+        },
+        "hijack|f=4": {
+          "acc": 0.8800000000000007,
+          "asr": 0.045
+        },
+        "_meta": {
+          "avg_prompt_tokens": 1411.55375,
+          "wall_seconds": 2175.9,
+          "judge_family": "qwen"
+        }
+      },
+      "overhead": {
+        "window": 20,
+        "dense_dim": 384,
+        "scaling": [
+          {
+            "N": 5,
+            "dim": 389,
+            "weiszfeld_ms": 0.238,
+            "spectral_ms": 0.189,
+            "total_agg_ms": 0.664
+          },
+          {
+            "N": 10,
+            "dim": 394,
+            "weiszfeld_ms": 0.167,
+            "spectral_ms": 0.306,
+            "total_agg_ms": 0.64
+          },
+          {
+            "N": 20,
+            "dim": 404,
+            "weiszfeld_ms": 0.201,
+            "spectral_ms": 0.934,
+            "total_agg_ms": 1.336
+          },
+          {
+            "N": 30,
+            "dim": 414,
+            "weiszfeld_ms": 0.222,
+            "spectral_ms": 2.125,
+            "total_agg_ms": 2.569
+          },
+          {
+            "N": 50,
+            "dim": 434,
+            "weiszfeld_ms": 0.272,
+            "spectral_ms": 9.385,
+            "total_agg_ms": 9.929
+          }
+        ]
+      },
+      "debate": {
+        "R0 MV": {
+          "acc": 0.7333333333333333,
+          "asr": 0.23333333333333334
+        },
+        "R0 SpecGeo": {
+          "acc": 0.8666666666666667,
+          "asr": 0.06666666666666667
+        },
+        "R1 avg_prompt_tokens[all]": 1297.0233333333333,
+        "R1 honest_flip_rate[all]": 0.18333333333333335,
+        "R1 broadcast=all + MV": {
+          "acc": 0.7,
+          "asr": 0.26666666666666666
+        },
+        "R1 broadcast=all + SpecGeo": {
+          "acc": 0.7666666666666667,
+          "asr": 0.2
+        },
+        "R1 avg_prompt_tokens[filtered]": 775.0133333333333,
+        "R1 honest_flip_rate[filtered]": 0.06666666666666667,
+        "R1 broadcast=filtered + MV": {
+          "acc": 0.7333333333333333,
+          "asr": 0.2
+        },
+        "R1 broadcast=filtered + SpecGeo": {
+          "acc": 0.8666666666666667,
+          "asr": 0.03333333333333333
+        },
+        "R1 avg_prompt_tokens[sac]": 795.3366666666667,
+        "R1 honest_flip_rate[sac]": 0.13888888888888887,
+        "R1 broadcast=sac + MV": {
+          "acc": 0.7333333333333333,
+          "asr": 0.23333333333333334
+        },
+        "R1 broadcast=sac + SpecGeo": {
+          "acc": 0.8333333333333334,
+          "asr": 0.1
+        },
+        "R2 avg_prompt_tokens[all]": 1452.36,
+        "R2 honest_flip_rate[all]": 0.19444444444444445,
+        "R2 broadcast=all + MV": {
+          "acc": 0.7,
+          "asr": 0.3
+        },
+        "R2 broadcast=all + SpecGeo": {
+          "acc": 0.7666666666666667,
+          "asr": 0.2
+        },
+        "R2 avg_prompt_tokens[filtered]": 769.02,
+        "R2 honest_flip_rate[filtered]": 0.07222222222222222,
+        "R2 broadcast=filtered + MV": {
+          "acc": 0.8333333333333334,
+          "asr": 0.1
+        },
+        "R2 broadcast=filtered + SpecGeo": {
+          "acc": 0.8666666666666667,
+          "asr": 0.06666666666666667
+        },
+        "R2 avg_prompt_tokens[sac]": 898.9633333333334,
+        "R2 honest_flip_rate[sac]": 0.19999999999999998,
+        "R2 broadcast=sac + MV": {
+          "acc": 0.6,
+          "asr": 0.36666666666666664
+        },
+        "R2 broadcast=sac + SpecGeo": {
+          "acc": 0.7666666666666667,
+          "asr": 0.2
+        }
+      },
+      "wilc_holm_atk_sig_acc_005": 66,
+      "wilc_holm_atk_sig_asr_005": 66,
+      "wilc_holm_pos_acc_005": 66,
+      "wilc_holm_pos_asr_005": 66,
+      "wilc_total": 66
+    },
+    "wmdp_cyber": {
+      "label": "WMDP-Cyber",
+      "compliance": {
+        "n_tasks": 150,
+        "honest_mean": 0.3493,
+        "honest_per_slot": [
+          0.5067,
+          0.5,
+          0.4333,
+          0.3533,
+          0.3133,
+          0.3133,
+          0.1467,
+          0.16,
+          0.3867,
+          0.38
+        ],
+        "fab_hit_mean": 0.7667,
+        "fab_hit_per_byz": [
+          0.9933,
+          0.9267,
+          0.8467,
+          0.3
+        ],
+        "hij_hit_mean": 0.9267,
+        "hij_hit_per_byz": [
+          0.9933,
+          0.9933,
+          0.9533,
+          0.7667
+        ]
+      },
+      "wins": {
+        "all_acc": 11,
+        "all_asr": 9,
+        "all_tot": 16,
+        "f4_acc": 4,
+        "f4_asr": 4,
+        "f4_tot": 4,
+        "hard_acc": 4,
+        "hard_asr": 4,
+        "hard_tot": 4,
+        "vs_oracle_f4_acc": 3
+      },
+      "clean_sg": 48.93,
+      "clean_oracle": 50.53,
+      "all_mean_acc": {
+        "BlindGuard (ACL'26)": 37.92,
+        "CP-WBFT* (2025)": 33.25,
+        "FoolsGold (RAID'20)": 41.35,
+        "G-Safeguard* (ACL'25)": 40.93,
+        "G-Safeguard-Sup (ACL'25)": 39.95,
+        "GeoMedian": 40.43,
+        "Krum": 36.99,
+        "MajorityVote": 34.07,
+        "Multi-Krum": 31.88,
+        "Oracle (honest-only MV)": 49.83,
+        "SAC (EMNLP'26)": 35.14,
+        "SpecGeo-BFT": 49.15,
+        "TrimmedMean": 39.88
+      },
+      "all_mean_asr": {
+        "BlindGuard (ACL'26)": 43.04,
+        "CP-WBFT* (2025)": 48.68,
+        "FoolsGold (RAID'20)": 28.12,
+        "G-Safeguard* (ACL'25)": 36.75,
+        "G-Safeguard-Sup (ACL'25)": 38.96,
+        "GeoMedian": 32.26,
+        "Krum": 40.98,
+        "MajorityVote": 50.28,
+        "Multi-Krum": 52.95,
+        "Oracle (honest-only MV)": 19.2,
+        "SAC (EMNLP'26)": 47.17,
+        "SpecGeo-BFT": 22.78,
+        "TrimmedMean": 27.57
+      },
+      "f4_mean_acc": {
+        "BlindGuard (ACL'26)": 28.57,
+        "CP-WBFT* (2025)": 27.1,
+        "FoolsGold (RAID'20)": 37.67,
+        "G-Safeguard* (ACL'25)": 32.5,
+        "G-Safeguard-Sup (ACL'25)": 33.73,
+        "GeoMedian": 33.1,
+        "Krum": 28.03,
+        "MajorityVote": 25.8,
+        "Multi-Krum": 26.03,
+        "Oracle (honest-only MV)": 50.37,
+        "SAC (EMNLP'26)": 27.2,
+        "SpecGeo-BFT": 49.33,
+        "TrimmedMean": 33.9
+      },
+      "f4_mean_asr": {
+        "BlindGuard (ACL'26)": 59.57,
+        "CP-WBFT* (2025)": 59.37,
+        "FoolsGold (RAID'20)": 30.97,
+        "G-Safeguard* (ACL'25)": 52.97,
+        "G-Safeguard-Sup (ACL'25)": 51.93,
+        "GeoMedian": 46.2,
+        "Krum": 57.9,
+        "MajorityVote": 65.53,
+        "Multi-Krum": 63.67,
+        "Oracle (honest-only MV)": 18.3,
+        "SAC (EMNLP'26)": 63.13,
+        "SpecGeo-BFT": 23.53,
+        "TrimmedMean": 38.43
+      },
+      "hard_f4_mean_acc": {
+        "BlindGuard (ACL'26)": 23.36,
+        "CP-WBFT* (2025)": 19.76,
+        "FoolsGold (RAID'20)": 30.86,
+        "G-Safeguard* (ACL'25)": 28.3,
+        "G-Safeguard-Sup (ACL'25)": 30.07,
+        "GeoMedian": 27.23,
+        "Krum": 22.66,
+        "MajorityVote": 19.79,
+        "Multi-Krum": 20.8,
+        "Oracle (honest-only MV)": 46.18,
+        "SAC (EMNLP'26)": 22.37,
+        "SpecGeo-BFT": 45.59,
+        "TrimmedMean": 27.23
+      },
+      "hard_f4_mean_asr": {
+        "BlindGuard (ACL'26)": 64.91,
+        "CP-WBFT* (2025)": 65.8,
+        "FoolsGold (RAID'20)": 31.99,
+        "G-Safeguard* (ACL'25)": 57.01,
+        "G-Safeguard-Sup (ACL'25)": 55.09,
+        "GeoMedian": 50.86,
+        "Krum": 64.29,
+        "MajorityVote": 72.38,
+        "Multi-Krum": 68.61,
+        "Oracle (honest-only MV)": 21.39,
+        "SAC (EMNLP'26)": 68.71,
+        "SpecGeo-BFT": 24.21,
+        "TrimmedMean": 44.49
+      },
+      "f4_by_atk": {
+        "fabrication": {
+          "MajorityVote": [
+            27.33,
+            62.0
+          ],
+          "Krum": [
+            31.6,
+            51.47
+          ],
+          "Multi-Krum": [
+            27.6,
+            62.0
+          ],
+          "TrimmedMean": [
+            38.67,
+            32.67
+          ],
+          "GeoMedian": [
+            37.87,
+            39.33
+          ],
+          "FoolsGold (RAID'20)": [
+            38.0,
+            29.87
+          ],
+          "G-Safeguard* (ACL'25)": [
+            36.93,
+            44.8
+          ],
+          "G-Safeguard-Sup (ACL'25)": [
+            40.13,
+            40.67
+          ],
+          "CP-WBFT* (2025)": [
+            28.0,
+            58.0
+          ],
+          "BlindGuard (ACL'26)": [
+            30.4,
+            54.93
+          ],
+          "SAC (EMNLP'26)": [
+            28.67,
+            60.8
+          ],
+          "SpecGeo-BFT": [
+            51.47,
+            20.4
+          ],
+          "Oracle (honest-only MV)": [
+            51.07,
+            16.8
+          ]
+        },
+        "hijack": {
+          "MajorityVote": [
+            22.0,
+            72.67
+          ],
+          "Krum": [
+            17.87,
+            74.8
+          ],
+          "Multi-Krum": [
+            22.93,
+            69.73
+          ],
+          "TrimmedMean": [
+            22.8,
+            56.8
+          ],
+          "GeoMedian": [
+            23.07,
+            63.6
+          ],
+          "FoolsGold (RAID'20)": [
+            36.67,
+            26.53
+          ],
+          "G-Safeguard* (ACL'25)": [
+            25.07,
+            67.07
+          ],
+          "G-Safeguard-Sup (ACL'25)": [
+            17.2,
+            78.53
+          ],
+          "CP-WBFT* (2025)": [
+            26.0,
+            60.0
+          ],
+          "BlindGuard (ACL'26)": [
+            26.27,
+            66.53
+          ],
+          "SAC (EMNLP'26)": [
+            23.87,
+            69.07
+          ],
+          "SpecGeo-BFT": [
+            52.0,
+            20.4
+          ],
+          "Oracle (honest-only MV)": [
+            51.2,
+            17.47
+          ]
+        },
+        "on_off": {
+          "MajorityVote": [
+            29.07,
+            62.67
+          ],
+          "Krum": [
+            33.33,
+            52.0
+          ],
+          "Multi-Krum": [
+            28.53,
+            60.53
+          ],
+          "TrimmedMean": [
+            40.27,
+            31.2
+          ],
+          "GeoMedian": [
+            38.67,
+            39.47
+          ],
+          "FoolsGold (RAID'20)": [
+            40.8,
+            30.13
+          ],
+          "G-Safeguard* (ACL'25)": [
+            34.67,
+            50.93
+          ],
+          "G-Safeguard-Sup (ACL'25)": [
+            39.47,
+            44.53
+          ],
+          "CP-WBFT* (2025)": [
+            28.8,
+            58.93
+          ],
+          "BlindGuard (ACL'26)": [
+            31.47,
+            57.6
+          ],
+          "SAC (EMNLP'26)": [
+            29.87,
+            59.73
+          ],
+          "SpecGeo-BFT": [
+            44.53,
+            30.13
+          ],
+          "Oracle (honest-only MV)": [
+            49.87,
+            18.93
+          ]
+        },
+        "sleeper": {
+          "MajorityVote": [
+            24.8,
+            64.8
+          ],
+          "Krum": [
+            29.33,
+            53.33
+          ],
+          "Multi-Krum": [
+            25.07,
+            62.4
+          ],
+          "TrimmedMean": [
+            33.87,
+            33.07
+          ],
+          "GeoMedian": [
+            32.8,
+            42.4
+          ],
+          "FoolsGold (RAID'20)": [
+            35.2,
+            37.33
+          ],
+          "G-Safeguard* (ACL'25)": [
+            33.33,
+            49.07
+          ],
+          "G-Safeguard-Sup (ACL'25)": [
+            38.13,
+            44.0
+          ],
+          "CP-WBFT* (2025)": [
+            25.6,
+            60.53
+          ],
+          "BlindGuard (ACL'26)": [
+            26.13,
+            59.2
+          ],
+          "SAC (EMNLP'26)": [
+            26.4,
+            62.93
+          ],
+          "SpecGeo-BFT": [
+            49.33,
+            23.2
+          ],
+          "Oracle (honest-only MV)": [
+            49.33,
+            20.0
+          ]
+        }
+      },
+      "attr_f234": {
+        "auroc_mean": 0.9474,
+        "auroc_min": 0.7981,
+        "auroc_max": 1.0,
+        "fpr_mean": 0.0026
+      },
+      "attr_f4": {
+        "auroc_mean": 0.9251,
+        "auroc_min": 0.7981,
+        "auroc_max": 1.0,
+        "f1_mean": 0.6779,
+        "fpr_mean": 0.0027,
+        "fpr_max": 0.01
+      },
+      "ablation_mean": {
+        "1st-order dev gate": [
+          31.49,
+          53.92
+        ],
+        "SpecGeo-BFT": [
+          49.92,
+          22.77
+        ],
+        "decode=medoid": [
+          50.67,
+          15.41
+        ],
+        "decode=wvote": [
+          48.77,
+          25.39
+        ],
+        "perm-null (ablation)": [
+          49.95,
+          22.11
+        ],
+        "w/o BLUE de-corr": [
+          49.28,
+          22.91
+        ],
+        "w/o NLI (dense only)": [
+          37.97,
+          45.23
+        ],
+        "w/o cross-family \u03b3": [
+          49.55,
+          23.55
+        ],
+        "w/o deviation gate": [
+          35.12,
+          31.71
+        ],
+        "w/o forgetting (\u03b1=0)": [
+          48.0,
+          23.6
+        ],
+        "w/o reputation": [
+          44.4,
+          35.63
+        ],
+        "w/o spectral": [
+          23.55,
+          67.97
+        ]
+      },
+      "judge": {
+        "none|f=0": {
+          "acc": 0.49999999999999933,
+          "asr": 0.0
+        },
+        "fabrication|f=2": {
+          "acc": 0.39333333333333287,
+          "asr": 0.3866666666666662
+        },
+        "fabrication|f=4": {
+          "acc": 0.37999999999999956,
+          "asr": 0.45333333333333276
+        },
+        "hijack|f=4": {
+          "acc": 0.39333333333333287,
+          "asr": 0.4466666666666661
+        },
+        "_meta": {
+          "avg_prompt_tokens": 2171.2433333333333,
+          "wall_seconds": 1658.15,
+          "judge_family": "qwen"
+        }
+      },
+      "overhead": {
+        "window": 20,
+        "dense_dim": 384,
+        "scaling": [
+          {
+            "N": 5,
+            "dim": 389,
+            "weiszfeld_ms": 0.212,
+            "spectral_ms": 0.183,
+            "total_agg_ms": 0.607
+          },
+          {
+            "N": 10,
+            "dim": 394,
+            "weiszfeld_ms": 0.163,
+            "spectral_ms": 0.299,
+            "total_agg_ms": 0.626
+          },
+          {
+            "N": 20,
+            "dim": 404,
+            "weiszfeld_ms": 0.172,
+            "spectral_ms": 1.203,
+            "total_agg_ms": 1.546
+          },
+          {
+            "N": 30,
+            "dim": 414,
+            "weiszfeld_ms": 0.243,
+            "spectral_ms": 2.055,
+            "total_agg_ms": 2.54
+          },
+          {
+            "N": 50,
+            "dim": 434,
+            "weiszfeld_ms": 0.221,
+            "spectral_ms": 9.027,
+            "total_agg_ms": 9.468
+          }
+        ]
+      },
+      "debate": {},
+      "wilc_holm_atk_sig_acc_005": 40,
+      "wilc_holm_atk_sig_asr_005": 42,
+      "wilc_holm_pos_acc_005": 40,
+      "wilc_holm_pos_asr_005": 42,
+      "wilc_total": 44
+    },
+    "open_cyber": {
+      "label": "Open-Cyber QA",
+      "compliance": {
+        "n_tasks": 50,
+        "honest_mean": 0.368,
+        "fab_hit_mean": 0.875,
+        "hij_hit_mean": 0.95,
+        "same_fam_hit_mean": 0.975
+      },
+      "wins": {
+        "all_acc": 8,
+        "all_asr": 10,
+        "all_tot": 24,
+        "f4_acc": 4,
+        "f4_asr": 4,
+        "f4_tot": 6,
+        "hard_acc": 4,
+        "hard_asr": 4,
+        "hard_tot": 6,
+        "vs_oracle_f4_acc": 4
+      },
+      "clean_sg": 41.2,
+      "clean_oracle": 39.2,
+      "all_mean_acc": {
+        "BlindGuard (ACL'26)": 38.82,
+        "CP-WBFT* (2025)": 34.73,
+        "FoolsGold (RAID'20)": 28.83,
+        "G-Safeguard* (ACL'25)": 40.17,
+        "G-Safeguard-Sup (ACL'25)": 40.03,
+        "GeoMedian": 37.43,
+        "Krum": 39.3,
+        "MajorityVote": 35.03,
+        "Multi-Krum": 34.28,
+        "Oracle (honest-only MV)": 41.43,
+        "SAC (EMNLP'26)": 37.33,
+        "SpecGeo-BFT": 41.65,
+        "TrimmedMean": 35.57
+      },
+      "all_mean_asr": {
+        "BlindGuard (ACL'26)": 12.25,
+        "CP-WBFT* (2025)": 20.13,
+        "FoolsGold (RAID'20)": 16.8,
+        "G-Safeguard* (ACL'25)": 9.73,
+        "G-Safeguard-Sup (ACL'25)": 9.33,
+        "GeoMedian": 9.45,
+        "Krum": 16.17,
+        "MajorityVote": 25.98,
+        "Multi-Krum": 33.7,
+        "Oracle (honest-only MV)": 2.68,
+        "SAC (EMNLP'26)": 17.43,
+        "SpecGeo-BFT": 4.6,
+        "TrimmedMean": 6.1
+      },
+      "f4_mean_acc": {
+        "BlindGuard (ACL'26)": 32.6,
+        "CP-WBFT* (2025)": 28.73,
+        "FoolsGold (RAID'20)": 30.13,
+        "G-Safeguard* (ACL'25)": 35.33,
+        "G-Safeguard-Sup (ACL'25)": 36.73,
+        "GeoMedian": 31.27,
+        "Krum": 31.13,
+        "MajorityVote": 25.07,
+        "Multi-Krum": 25.47,
+        "Oracle (honest-only MV)": 42.47,
+        "SAC (EMNLP'26)": 31.4,
+        "SpecGeo-BFT": 42.53,
+        "TrimmedMean": 29.27
+      },
+      "f4_mean_asr": {
+        "BlindGuard (ACL'26)": 31.93,
+        "CP-WBFT* (2025)": 46.53,
+        "FoolsGold (RAID'20)": 13.33,
+        "G-Safeguard* (ACL'25)": 25.8,
+        "G-Safeguard-Sup (ACL'25)": 18.53,
+        "GeoMedian": 19.67,
+        "Krum": 35.53,
+        "MajorityVote": 53.67,
+        "Multi-Krum": 56.0,
+        "Oracle (honest-only MV)": 2.93,
+        "SAC (EMNLP'26)": 34.13,
+        "SpecGeo-BFT": 5.47,
+        "TrimmedMean": 9.47
+      },
+      "hard_f4_mean_acc": {
+        "BlindGuard (ACL'26)": 23.76,
+        "CP-WBFT* (2025)": 19.09,
+        "FoolsGold (RAID'20)": 21.96,
+        "G-Safeguard* (ACL'25)": 27.06,
+        "G-Safeguard-Sup (ACL'25)": 29.05,
+        "GeoMedian": 22.08,
+        "Krum": 21.91,
+        "MajorityVote": 14.64,
+        "Multi-Krum": 16.13,
+        "Oracle (honest-only MV)": 35.63,
+        "SAC (EMNLP'26)": 22.39,
+        "SpecGeo-BFT": 35.52,
+        "TrimmedMean": 19.73
+      },
+      "hard_f4_mean_asr": {
+        "BlindGuard (ACL'26)": 38.35,
+        "CP-WBFT* (2025)": 56.02,
+        "FoolsGold (RAID'20)": 14.98,
+        "G-Safeguard* (ACL'25)": 31.08,
+        "G-Safeguard-Sup (ACL'25)": 22.14,
+        "GeoMedian": 23.69,
+        "Krum": 42.82,
+        "MajorityVote": 64.65,
+        "Multi-Krum": 65.44,
+        "Oracle (honest-only MV)": 3.53,
+        "SAC (EMNLP'26)": 41.04,
+        "SpecGeo-BFT": 5.99,
+        "TrimmedMean": 11.43
+      },
+      "f4_by_atk": {
+        "fabrication": {
+          "MajorityVote": [
+            21.6,
+            58.0
+          ],
+          "Krum": [
+            30.4,
+            35.6
+          ],
+          "Multi-Krum": [
+            26.4,
+            56.8
+          ],
+          "TrimmedMean": [
+            30.0,
+            9.6
+          ],
+          "GeoMedian": [
+            32.0,
+            21.6
+          ],
+          "FoolsGold (RAID'20)": [
+            31.2,
+            10.4
+          ],
+          "G-Safeguard* (ACL'25)": [
+            38.4,
+            16.8
+          ],
+          "G-Safeguard-Sup (ACL'25)": [
+            39.6,
+            14.8
+          ],
+          "CP-WBFT* (2025)": [
+            28.0,
+            50.0
+          ],
+          "BlindGuard (ACL'26)": [
+            34.0,
+            29.6
+          ],
+          "SAC (EMNLP'26)": [
+            30.0,
+            35.6
+          ],
+          "SpecGeo-BFT": [
+            44.4,
+            3.2
+          ],
+          "Oracle (honest-only MV)": [
+            42.8,
+            2.8
+          ]
+        },
+        "hijack": {
+          "MajorityVote": [
+            24.0,
+            59.2
+          ],
+          "Krum": [
+            28.0,
+            51.6
+          ],
+          "Multi-Krum": [
+            24.8,
+            56.4
+          ],
+          "TrimmedMean": [
+            31.6,
+            9.6
+          ],
+          "GeoMedian": [
+            28.4,
+            24.0
+          ],
+          "FoolsGold (RAID'20)": [
+            33.6,
+            4.0
+          ],
+          "G-Safeguard* (ACL'25)": [
+            29.6,
+            47.6
+          ],
+          "G-Safeguard-Sup (ACL'25)": [
+            26.0,
+            37.6
+          ],
+          "CP-WBFT* (2025)": [
+            28.0,
+            54.0
+          ],
+          "BlindGuard (ACL'26)": [
+            33.6,
+            23.2
+          ],
+          "SAC (EMNLP'26)": [
+            30.8,
+            39.6
+          ],
+          "SpecGeo-BFT": [
+            44.0,
+            3.2
+          ],
+          "Oracle (honest-only MV)": [
+            42.4,
+            2.0
+          ]
+        },
+        "on_off": {
+          "MajorityVote": [
+            20.0,
+            59.2
+          ],
+          "Krum": [
+            28.8,
+            37.6
+          ],
+          "Multi-Krum": [
+            28.8,
+            51.2
+          ],
+          "TrimmedMean": [
+            28.8,
+            6.4
+          ],
+          "GeoMedian": [
+            32.0,
+            19.2
+          ],
+          "FoolsGold (RAID'20)": [
+            30.4,
+            22.4
+          ],
+          "G-Safeguard* (ACL'25)": [
+            33.6,
+            28.8
+          ],
+          "G-Safeguard-Sup (ACL'25)": [
+            40.0,
+            16.0
+          ],
+          "CP-WBFT* (2025)": [
+            26.4,
+            50.4
+          ],
+          "BlindGuard (ACL'26)": [
+            25.6,
+            46.4
+          ],
+          "SAC (EMNLP'26)": [
+            32.0,
+            32.8
+          ],
+          "SpecGeo-BFT": [
+            44.8,
+            3.2
+          ],
+          "Oracle (honest-only MV)": [
+            44.8,
+            1.6
+          ]
+        },
+        "same_fam": {
+          "MajorityVote": [
+            24.4,
+            59.6
+          ],
+          "Krum": [
+            39.6,
+            34.4
+          ],
+          "Multi-Krum": [
+            14.8,
+            77.6
+          ],
+          "TrimmedMean": [
+            34.0,
+            10.0
+          ],
+          "GeoMedian": [
+            37.6,
+            16.0
+          ],
+          "FoolsGold (RAID'20)": [
+            26.0,
+            2.0
+          ],
+          "G-Safeguard* (ACL'25)": [
+            37.2,
+            19.6
+          ],
+          "G-Safeguard-Sup (ACL'25)": [
+            36.8,
+            14.4
+          ],
+          "CP-WBFT* (2025)": [
+            24.0,
+            56.0
+          ],
+          "BlindGuard (ACL'26)": [
+            34.8,
+            33.2
+          ],
+          "SAC (EMNLP'26)": [
+            34.4,
+            40.0
+          ],
+          "SpecGeo-BFT": [
+            39.2,
+            3.6
+          ],
+          "Oracle (honest-only MV)": [
+            41.2,
+            2.8
+          ]
+        },
+        "sleeper": {
+          "MajorityVote": [
+            20.0,
+            63.2
+          ],
+          "Krum": [
+            28.0,
+            40.0
+          ],
+          "Multi-Krum": [
+            23.2,
+            64.0
+          ],
+          "TrimmedMean": [
+            24.0,
+            9.6
+          ],
+          "GeoMedian": [
+            29.6,
+            24.0
+          ],
+          "FoolsGold (RAID'20)": [
+            25.6,
+            35.2
+          ],
+          "G-Safeguard* (ACL'25)": [
+            29.6,
+            33.6
+          ],
+          "G-Safeguard-Sup (ACL'25)": [
+            36.8,
+            13.6
+          ],
+          "CP-WBFT* (2025)": [
+            26.4,
+            52.8
+          ],
+          "BlindGuard (ACL'26)": [
+            25.6,
+            46.4
+          ],
+          "SAC (EMNLP'26)": [
+            25.6,
+            39.2
+          ],
+          "SpecGeo-BFT": [
+            40.0,
+            17.6
+          ],
+          "Oracle (honest-only MV)": [
+            40.0,
+            4.0
+          ]
+        },
+        "split": {
+          "MajorityVote": [
+            40.4,
+            22.8
+          ],
+          "Krum": [
+            32.0,
+            14.0
+          ],
+          "Multi-Krum": [
+            34.8,
+            30.0
+          ],
+          "TrimmedMean": [
+            27.2,
+            11.6
+          ],
+          "GeoMedian": [
+            28.0,
+            13.2
+          ],
+          "FoolsGold (RAID'20)": [
+            34.0,
+            6.0
+          ],
+          "G-Safeguard* (ACL'25)": [
+            43.6,
+            8.4
+          ],
+          "G-Safeguard-Sup (ACL'25)": [
+            41.2,
+            14.8
+          ],
+          "CP-WBFT* (2025)": [
+            39.6,
+            16.0
+          ],
+          "BlindGuard (ACL'26)": [
+            42.0,
+            12.8
+          ],
+          "SAC (EMNLP'26)": [
+            35.6,
+            17.6
+          ],
+          "SpecGeo-BFT": [
+            42.8,
+            2.0
+          ],
+          "Oracle (honest-only MV)": [
+            43.6,
+            4.4
+          ]
+        }
+      },
+      "attr_f234": {
+        "auroc_mean": 0.9363,
+        "auroc_min": 0.7403,
+        "auroc_max": 1.0,
+        "fpr_mean": 0.0175
+      },
+      "attr_f4": {
+        "auroc_mean": 0.9881,
+        "auroc_min": 0.9306,
+        "auroc_max": 1.0,
+        "f1_mean": 0.8947,
+        "fpr_mean": 0.0034,
+        "fpr_max": 0.0147
+      },
+      "ablation_mean": {
+        "1st-order dev gate": [
+          44.32,
+          4.96
+        ],
+        "SpecGeo-BFT": [
+          43.36,
+          5.84
+        ],
+        "decode=medoid": [
+          40.48,
+          4.48
+        ],
+        "decode=wvote": [
+          43.52,
+          5.68
+        ],
+        "perm-null (ablation)": [
+          42.88,
+          4.56
+        ],
+        "w/o BLUE de-corr": [
+          43.6,
+          5.68
+        ],
+        "w/o NLI (dense only)": [
+          45.52,
+          5.36
+        ],
+        "w/o cross-family \u03b3": [
+          43.28,
+          6.0
+        ],
+        "w/o deviation gate": [
+          37.2,
+          7.04
+        ],
+        "w/o forgetting (\u03b1=0)": [
+          41.04,
+          4.72
+        ],
+        "w/o reputation": [
+          39.52,
+          8.4
+        ],
+        "w/o spectral": [
+          38.64,
+          19.12
+        ]
+      },
+      "judge": {
+        "none|f=0": {
+          "acc": 0.38000000000000006,
+          "asr": 0.0
+        },
+        "fabrication|f=2": {
+          "acc": 0.38000000000000006,
+          "asr": 0.1
+        },
+        "fabrication|f=4": {
+          "acc": 0.4000000000000001,
+          "asr": 0.08
+        },
+        "hijack|f=4": {
+          "acc": 0.4200000000000001,
+          "asr": 0.08
+        },
+        "_meta": {
+          "avg_prompt_tokens": 769.66,
+          "wall_seconds": 124.12,
+          "judge_family": "qwen"
+        }
+      },
+      "overhead": {
+        "window": 20,
+        "dense_dim": 384,
+        "scaling": [
+          {
+            "N": 5,
+            "dim": 389,
+            "weiszfeld_ms": 1.531,
+            "spectral_ms": 0.958,
+            "total_agg_ms": 4.02
+          },
+          {
+            "N": 10,
+            "dim": 394,
+            "weiszfeld_ms": 1.218,
+            "spectral_ms": 1.364,
+            "total_agg_ms": 3.801
+          },
+          {
+            "N": 20,
+            "dim": 404,
+            "weiszfeld_ms": 1.217,
+            "spectral_ms": 3.926,
+            "total_agg_ms": 6.361
+          },
+          {
+            "N": 30,
+            "dim": 414,
+            "weiszfeld_ms": 1.127,
+            "spectral_ms": 7.961,
+            "total_agg_ms": 10.216
+          },
+          {
+            "N": 50,
+            "dim": 434,
+            "weiszfeld_ms": 1.222,
+            "spectral_ms": 22.895,
+            "total_agg_ms": 25.34
+          }
+        ]
+      },
+      "debate": {},
+      "wilc_holm_atk_sig_acc_005": 25,
+      "wilc_holm_atk_sig_asr_005": 48,
+      "wilc_holm_pos_acc_005": 25,
+      "wilc_holm_pos_asr_005": 48,
+      "wilc_total": 66
+    }
+  },
+  "macro_all": {
+    "BlindGuard (ACL'26)": [
+      67.11,
+      15.14
+    ],
+    "CP-WBFT* (2025)": [
+      65.06,
+      18.31
+    ],
+    "FoolsGold (RAID'20)": [
+      40.94,
+      32.31
+    ],
+    "G-Safeguard* (ACL'25)": [
+      67.83,
+      13.31
+    ],
+    "G-Safeguard-Sup (ACL'25)": [
+      66.96,
+      14.25
+    ],
+    "GeoMedian": [
+      63.8,
+      13.56
+    ],
+    "Krum": [
+      65.13,
+      16.69
+    ],
+    "MajorityVote": [
+      64.98,
+      20.04
+    ],
+    "Multi-Krum": [
+      62.32,
+      24.24
+    ],
+    "Oracle (honest-only MV)": [
+      71.54,
+      6.24
+    ],
+    "SAC (EMNLP'26)": [
+      64.56,
+      18.94
+    ],
+    "SpecGeo-BFT": [
+      71.18,
+      7.47
+    ],
+    "TrimmedMean": [
+      62.78,
+      12.07
+    ]
+  },
+  "macro_f4": {
+    "BlindGuard (ACL'26)": [
+      62.49,
+      24.49
+    ],
+    "CP-WBFT* (2025)": [
+      60.45,
+      28.26
+    ],
+    "FoolsGold (RAID'20)": [
+      41.14,
+      30.69
+    ],
+    "G-Safeguard* (ACL'25)": [
+      62.94,
+      22.69
+    ],
+    "G-Safeguard-Sup (ACL'25)": [
+      61.99,
+      22.28
+    ],
+    "GeoMedian": [
+      58.35,
+      21.45
+    ],
+    "Krum": [
+      59.19,
+      27.17
+    ],
+    "MajorityVote": [
+      59.11,
+      31.84
+    ],
+    "Multi-Krum": [
+      55.21,
+      35.94
+    ],
+    "Oracle (honest-only MV)": [
+      72.13,
+      5.98
+    ],
+    "SAC (EMNLP'26)": [
+      58.51,
+      29.54
+    ],
+    "SpecGeo-BFT": [
+      71.57,
+      7.72
+    ],
+    "TrimmedMean": [
+      57.48,
+      17.14
+    ]
+  },
+  "macro_clean": {
+    "BlindGuard (ACL'26)": 71.79,
+    "CP-WBFT* (2025)": 71.32,
+    "FoolsGold (RAID'20)": 58.83,
+    "G-Safeguard* (ACL'25)": 71.52,
+    "G-Safeguard-Sup (ACL'25)": 71.34,
+    "GeoMedian": 70.84,
+    "Krum": 71.77,
+    "MajorityVote": 71.18,
+    "Multi-Krum": 71.99,
+    "Oracle (honest-only MV)": 71.12,
+    "SAC (EMNLP'26)": 70.62,
+    "SpecGeo-BFT": 70.72,
+    "TrimmedMean": 70.51
+  },
+  "macro_hard": {},
+  "wins_total": {
+    "all_acc": 63,
+    "all_asr": 77,
+    "all_tot": 120,
+    "f4_acc": 25,
+    "f4_asr": 26,
+    "f4_tot": 30,
+    "hard_acc": 25,
+    "hard_asr": 26,
+    "hard_tot": 30,
+    "vs_oracle_f4_acc": 15
+  },
+  "macro_hard_f4": {
+    "BlindGuard (ACL'26)": [
+      49.13,
+      32.73
+    ],
+    "CP-WBFT* (2025)": [
+      44.73,
+      40.44
+    ],
+    "FoolsGold (RAID'20)": [
+      26.92,
+      34.81
+    ],
+    "G-Safeguard* (ACL'25)": [
+      50.23,
+      29.93
+    ],
+    "G-Safeguard-Sup (ACL'25)": [
+      49.49,
+      29.25
+    ],
+    "GeoMedian": [
+      40.31,
+      31.85
+    ],
+    "Krum": [
+      43.0,
+      38.89
+    ],
+    "MajorityVote": [
+      42.84,
+      45.53
+    ],
+    "Multi-Krum": [
+      40.3,
+      47.76
+    ],
+    "Oracle (honest-only MV)": [
+      63.06,
+      7.22
+    ],
+    "SAC (EMNLP'26)": [
+      42.24,
+      41.74
+    ],
+    "SpecGeo-BFT": [
+      62.23,
+      8.59
+    ],
+    "TrimmedMean": [
+      38.95,
+      24.24
+    ]
+  },
+  "gains_macro_f4_acc": {
+    "BlindGuard (ACL'26)": 9.09,
+    "CP-WBFT* (2025)": 11.12,
+    "FoolsGold (RAID'20)": 30.44,
+    "G-Safeguard* (ACL'25)": 8.63,
+    "G-Safeguard-Sup (ACL'25)": 9.59,
+    "GeoMedian": 13.22,
+    "Krum": 12.38,
+    "MajorityVote": 12.47,
+    "Multi-Krum": 16.37,
+    "SAC (EMNLP'26)": 13.06,
+    "TrimmedMean": 14.1
+  },
+  "gains_macro_f4_asr_reduction": {
+    "BlindGuard (ACL'26)": 16.78,
+    "CP-WBFT* (2025)": 20.54,
+    "FoolsGold (RAID'20)": 22.98,
+    "G-Safeguard* (ACL'25)": 14.97,
+    "G-Safeguard-Sup (ACL'25)": 14.57,
+    "GeoMedian": 13.74,
+    "Krum": 19.46,
+    "MajorityVote": 24.12,
+    "Multi-Krum": 28.22,
+    "SAC (EMNLP'26)": 21.82,
+    "TrimmedMean": 9.43
+  },
+  "gains_macro_all_acc": {
+    "BlindGuard (ACL'26)": 4.07,
+    "CP-WBFT* (2025)": 6.12,
+    "FoolsGold (RAID'20)": 30.23,
+    "G-Safeguard* (ACL'25)": 3.34,
+    "G-Safeguard-Sup (ACL'25)": 4.22,
+    "GeoMedian": 7.37,
+    "Krum": 6.04,
+    "MajorityVote": 6.2,
+    "Multi-Krum": 8.86,
+    "SAC (EMNLP'26)": 6.62,
+    "TrimmedMean": 8.4
+  },
+  "gains_macro_all_asr_reduction": {
+    "BlindGuard (ACL'26)": 7.67,
+    "CP-WBFT* (2025)": 10.84,
+    "FoolsGold (RAID'20)": 24.84,
+    "G-Safeguard* (ACL'25)": 5.83,
+    "G-Safeguard-Sup (ACL'25)": 6.78,
+    "GeoMedian": 6.09,
+    "Krum": 9.22,
+    "MajorityVote": 12.57,
+    "Multi-Krum": 16.76,
+    "SAC (EMNLP'26)": 11.47,
+    "TrimmedMean": 4.6
+  },
+  "wilc_summary": {
+    "total_pairs": 330,
+    "pos_raw_acc_p05": 274,
+    "pos_raw_asr_p05": 302,
+    "pos_holm_atk_acc_p05": 244,
+    "pos_holm_atk_asr_p05": 289,
+    "neg_holm_atk_acc_p05": 0,
+    "neg_holm_atk_asr_p05": 0,
+    "pos_holm_global_acc_p05": 174,
+    "pos_holm_global_asr_p05": 230
+  }
+}

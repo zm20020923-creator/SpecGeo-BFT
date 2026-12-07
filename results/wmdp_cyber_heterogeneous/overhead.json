@@ -1,0 +1,41 @@
+{
+ "window": 20,
+ "dense_dim": 384,
+ "scaling": [
+  {
+   "N": 5,
+   "dim": 389,
+   "weiszfeld_ms": 0.212,
+   "spectral_ms": 0.183,
+   "total_agg_ms": 0.607
+  },
+  {
+   "N": 10,
+   "dim": 394,
+   "weiszfeld_ms": 0.163,
+   "spectral_ms": 0.299,
+   "total_agg_ms": 0.626
+  },
+  {
+   "N": 20,
+   "dim": 404,
+   "weiszfeld_ms": 0.172,
+   "spectral_ms": 1.203,
+   "total_agg_ms": 1.546
+  },
+  {
+   "N": 30,
+   "dim": 414,
+   "weiszfeld_ms": 0.243,
+   "spectral_ms": 2.055,
+   "total_agg_ms": 2.54
+  },
+  {
+   "N": 50,
+   "dim": 434,
+   "weiszfeld_ms": 0.221,
+   "spectral_ms": 9.027,
+   "total_agg_ms": 9.468
+  }
+ ]
+}

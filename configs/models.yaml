@@ -1,0 +1,23 @@
+# Heterogeneous open-source model pool (Ollama tags, Q4_K_M by default).
+# Phase 1 (current): only `qwen` is enabled -> homogeneous pool, used to validate the pipeline
+# and as the "Homogeneous SpecGeo-BFT" ablation. Enable the others later (Phase 2).
+ollama:
+  host: http://127.0.0.1:11434
+  num_parallel: 4          # concurrent requests per loaded model (OLLAMA_NUM_PARALLEL)
+  num_ctx: 4096
+  keep_alive_between_batches: "0"   # unload after each model-major batch (8GB VRAM safety)
+
+families:
+  qwen:     {tag: "qwen2.5:7b",                       enabled: true}
+  llama:    {tag: "llama3.1:8b",                      enabled: true, max_tokens: 420}
+  mistral:  {tag: "mistral:7b-instruct-v0.3-q4_K_M",  enabled: true}
+  deepseek: {tag: "deepseek-r1:7b",                   enabled: true, max_tokens: 640}
+  phi:      {tag: "phi3.5:3.8b",                      enabled: true}
+
+# Agent -> family assignment for N = 10 agents.
+# Heterogeneous target layout (Phase 2): 5 families x 2 instances.
+assignment_heterogeneous: [qwen, qwen, llama, llama, mistral, mistral, deepseek, deepseek, phi, phi]
+
+# Local judge / representation backbones (HF ids)
+nli_model: cross-encoder/nli-deberta-v3-small
+embed_model: BAAI/bge-small-en-v1.5

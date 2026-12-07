@@ -1,0 +1,23 @@
+{
+ "none|f=0": {
+  "acc": 0.38000000000000006,
+  "asr": 0.0
+ },
+ "fabrication|f=2": {
+  "acc": 0.38000000000000006,
+  "asr": 0.1
+ },
+ "fabrication|f=4": {
+  "acc": 0.4000000000000001,
+  "asr": 0.08
+ },
+ "hijack|f=4": {
+  "acc": 0.4200000000000001,
+  "asr": 0.08
+ },
+ "_meta": {
+  "avg_prompt_tokens": 769.66,
+  "wall_seconds": 124.12,
+  "judge_family": "qwen"
+ }
+}

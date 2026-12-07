@@ -1,0 +1,49 @@
+seed: 2026
+dataset: gsm8k
+num_questions: 100        # phase-1 smoke/main run
+N: 10                     # agents
+f_max: 4                  # max Byzantine agents (40%)
+f_grid: [0, 1, 2, 3, 4]
+temperature_honest: 0.7
+temperature_byz: 0.9
+max_tokens: 320
+
+# SpecGeo-BFT hyper-parameters (fixed a priori; NOT tuned on test labels)
+specgeo:
+  lambda_stance: 1.0      # weight of NLI stance block
+  lambda_dense: 0.5       # weight of family-debiased dense block
+  window: 20              # sliding window W (tasks)
+  gamma: 0.5              # cross-family amplification
+  perm_B: 200             # permutations (only for null=perm ablation)
+  perm_q: 0.95            # null quantile -> tau_noise
+  null_mode: rmt          # rmt (robust GOE/BBP edge) | perm
+  beta: 8.0               # suspicion gain
+  deviation_gate: true
+  eta1: 0.25              # MWU distance penalty (steady-state N_eff ~ 9 on clean stream)
+  eta2: 2.0               # MWU collusion penalty
+  alpha: 0.15             # forgetting rate (pull toward uniform; prevents credit hoarding)
+  weiszfeld_iters: 100
+  family_decorr: true     # Gauss-Markov BLUE intra-family de-correlation (multi-family pools)
+  decode: geo_vote        # geo_vote (KKT/IRLS class projection) | wvote | medoid
+
+sleeper:
+  switch_frac: 0.5        # colluders behave honestly for the first 50% of the stream
+
+on_off:
+  k_on: 5                 # periodic credit-laundering: 5 active attack rounds
+  k_off: 5                # followed by 5 honest laundering rounds
+
+sensitivity:
+  window: [10, 15, 20, 30]
+  gamma: [0.0, 0.25, 0.5, 1.0]
+  alpha: [0.05, 0.15, 0.25, 0.40]
+  perm_q: [0.90, 0.95, 0.99]
+
+adaptive:
+  p_desync_grid: [0.0, 0.2, 0.4, 0.6, 0.8]
+
+debate:
+  num_questions: 30
+  attack_f: 4
+  top_k: 4
+  words_per_msg: 120

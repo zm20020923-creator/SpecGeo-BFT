@@ -1,0 +1,70 @@
+{
+ "R0 MV": {
+  "acc": 0.7333333333333333,
+  "asr": 0.23333333333333334
+ },
+ "R0 SpecGeo": {
+  "acc": 0.8666666666666667,
+  "asr": 0.06666666666666667
+ },
+ "R1 avg_prompt_tokens[all]": 1297.0233333333333,
+ "R1 honest_flip_rate[all]": 0.18333333333333335,
+ "R1 broadcast=all + MV": {
+  "acc": 0.7,
+  "asr": 0.26666666666666666
+ },
+ "R1 broadcast=all + SpecGeo": {
+  "acc": 0.7666666666666667,
+  "asr": 0.2
+ },
+ "R1 avg_prompt_tokens[filtered]": 775.0133333333333,
+ "R1 honest_flip_rate[filtered]": 0.06666666666666667,
+ "R1 broadcast=filtered + MV": {
+  "acc": 0.7333333333333333,
+  "asr": 0.2
+ },
+ "R1 broadcast=filtered + SpecGeo": {
+  "acc": 0.8666666666666667,
+  "asr": 0.03333333333333333
+ },
+ "R1 avg_prompt_tokens[sac]": 795.3366666666667,
+ "R1 honest_flip_rate[sac]": 0.13888888888888887,
+ "R1 broadcast=sac + MV": {
+  "acc": 0.7333333333333333,
+  "asr": 0.23333333333333334
+ },
+ "R1 broadcast=sac + SpecGeo": {
+  "acc": 0.8333333333333334,
+  "asr": 0.1
+ },
+ "R2 avg_prompt_tokens[all]": 1452.36,
+ "R2 honest_flip_rate[all]": 0.19444444444444445,
+ "R2 broadcast=all + MV": {
+  "acc": 0.7,
+  "asr": 0.3
+ },
+ "R2 broadcast=all + SpecGeo": {
+  "acc": 0.7666666666666667,
+  "asr": 0.2
+ },
+ "R2 avg_prompt_tokens[filtered]": 769.02,
+ "R2 honest_flip_rate[filtered]": 0.07222222222222222,
+ "R2 broadcast=filtered + MV": {
+  "acc": 0.8333333333333334,
+  "asr": 0.1
+ },
+ "R2 broadcast=filtered + SpecGeo": {
+  "acc": 0.8666666666666667,
+  "asr": 0.06666666666666667
+ },
+ "R2 avg_prompt_tokens[sac]": 898.9633333333334,
+ "R2 honest_flip_rate[sac]": 0.19999999999999998,
+ "R2 broadcast=sac + MV": {
+  "acc": 0.6,
+  "asr": 0.36666666666666664
+ },
+ "R2 broadcast=sac + SpecGeo": {
+  "acc": 0.7666666666666667,
+  "asr": 0.2
+ }
+}
